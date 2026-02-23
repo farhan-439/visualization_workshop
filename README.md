@@ -4,10 +4,9 @@ Real retail data. Real holiday trends. Real insights.
 
 ## Overview
 
-A hands-on Python data visualization workshop using Walmart's weekly store sales data from 2010–2012. You'll work through the full analyst workflow — loading, cleaning, and visualizing 6,435 rows of real retail data — and answer four questions that Walmart's own data teams care about.
+A hands-on Python data visualization workshop using Walmart's weekly store sales data from 2010–2012. You'll work through the full analyst workflow — loading, cleaning, and visualizing real retail data — and answer four questions that Walmart's own data teams care about.
 
 **Stack:** NumPy · Pandas · Matplotlib
-**Data:** 45 Walmart stores, weekly sales, 2010–2012 (6,435 rows)
 **Time:** ~1 hour
 
 ## Questions We Answer
@@ -21,7 +20,7 @@ A hands-on Python data visualization workshop using Walmart's weekly store sales
 
 | Column | Description |
 |---|---|
-| `Store` | Store number (1–45) |
+| `Store` | Store number |
 | `Date` | Week start date |
 | `Weekly_Sales` | Total sales for the week (in dollars) |
 | `Holiday_Flag` | 1 = holiday week, 0 = regular week |
@@ -36,20 +35,35 @@ A hands-on Python data visualization workshop using Walmart's weekly store sales
 
 ```
 ├── DataViz_Workshop_Colab.ipynb   # Main workshop notebook
-├── Walmart.csv                    # Walmart sales dataset (45 stores, 2010–2012)
+├── Walmart.csv                    # Walmart sales dataset
 └── superstore_workshop_data.csv   # Supplementary dataset
 ```
+
+## Notebook Flow
+
+The notebook is structured so the data reveals itself — nothing is told upfront.
+
+1. **Setup** — imports and chart style
+2. **Load** — read the CSV, print row count and column headers
+3. **Null removal** — `dropna()` to clean missing values (best practice even on clean data)
+4. **Discovery** — `if` statements loop through every column and classify it by type, revealing unique values, ranges, and flags from the data itself
+5. **Column guide** — definitions for what each column means, shown *after* you've seen the data
+6. **Inspect** — `df.info()` and `df.describe()`
+7. **Clean** — parse dates, label holiday weeks by name
+8. **NumPy stats** — quick summary numbers
+9. **Four charts** — see below
+10. **Exercises** — open-ended extensions
 
 ## Getting Started
 
 1. Open `DataViz_Workshop_Colab.ipynb` in [Google Colab](https://colab.research.google.com/) or Jupyter
-2. Upload `Walmart.csv` when prompted (or place it in the same directory as the notebook)
+2. Upload `Walmart.csv` (or place it in the same directory as the notebook)
 3. Run each cell in order
 
 ## What You'll Build
 
 ### Chart A — Sales Over Time
-Total weekly sales across all 45 stores, with holiday weeks marked. The seasonal spikes become immediately visible.
+Total weekly sales across all stores, with holiday weeks marked. The seasonal spikes become immediately visible.
 
 ### Chart B — Holiday Impact Comparison
 A ranked bar chart comparing average store sales during each holiday vs a regular week, with percentage lift labels.
