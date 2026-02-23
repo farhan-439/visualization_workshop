@@ -1,0 +1,1213 @@
+Order Date,Region,State,Segment,Ship Mode,Category,Sub - Category, Sales ($) ,Profit ($),Discount(%),Quantity
+2023-03-07,South,NY,Corporate,Second Class,Office Supplies,Labels,293.03,80.21,0.0,7
+2023-10-22,South,NY,Corporate,Second Class,Office Supplies,Paper,222.68,36.5,0.0,6
+2023-09-24,West,GA,Corporate,Standard Class,Office Supplies,Binders,213.63,13.46,0.1,7
+2024-02-17,Central,MA,Home Office,Second Class,Furniture,Furnishings,1194.61,248.47,0.0,8
+2024-08-05,South,TX,Home Office,First Class,Office Supplies,Art,253.75,10.15,0.05,8
+2024-02-18,Central,MA,Consumer,First Class,Technology,Accessories,155.86,41.08,0.0,1
+2023-04-03,Central,IL,Corporate,Same Day,Technology,Copiers,1139.79,94.4,0.15,5
+2023-12-30,Central,TX,Corporate,Second Class,Furniture,Tables,215.38,38.87,0.1,4
+2023-07-12,South,GA,Consumer,First Class,Technology,Accessories,335.8,3.26,0.0,3
+2023-12-27,Central,CA,Corporate,Second Class,Furniture,Bookcases,707.21,76.59,0.1,6
+2024-08-03,East,IL,Consumer,Same Day,Technology,Copiers,766.91,358.74,0.1,4
+2023-04-28,Central,PA,Corporate,Second Class,Technology,Accessories,1920.94,-114.79,0.05,4
+2023-03-28,West,PA,Consumer,First Class,Technology,Copiers,1619.33,440.87,0.0,8
+2023-05-29,South,PA,Corporate,Second Class,Office Supplies,Storage,71.48,11.54,0.2,3
+2023-03-26,Central,FL,Corporate,Second Class,Furniture,Furnishings,1479.44,-27.57,0.0,7
+2024-06-29,East,NY,Corporate,First Class,Technology,Machines,689.43,141.25,0.0,2
+2024-12-09,East,GA,Consumer,First Class,Technology,Copiers,988.25,304.87,0.0,6
+2023-08-18,South,IL,Corporate,Second Class,Technology,Machines,350.83,10.64,0.05,1
+2023-11-12,West,MA,Corporate,Same Day,Technology,Phones,509.01,6.05,0.15,2
+2023-07-20,West,PA,Corporate,Standard Class,Furniture,Chairs,3020.7,579.16,0.15,8
+2024-03-13,East,IL,Consumer,Second Class,Office Supplies,Binders,90.25,19.97,0.0,2
+2024-06-22,South,IL,Home Office,Same Day,Office Supplies,Binders,119.44,,0.0,2
+2024-05-18,East,TX,Home Office,Same Day,Technology,Machines,2605.56,617.0,0.15,10
+2024-07-27,West,NY,Home Office,First Class,Furniture,Tables,459.56,18.95,0.05,2
+2024-08-02,South,GA,Home Office,Same Day,Technology,Accessories,1728.48,438.21,0.05,4
+2024-03-12,Central,PA,Corporate,Same Day,Technology,Phones,904.53,336.41,0.0,7
+2024-12-29,South,GA,Home Office,Same Day,Furniture,Tables,1102.35,190.08,0.0,6
+2023-06-22,Central,GA,Consumer,Same Day,Technology,Phones,575.3,123.79,0.0,2
+2024-08-04,West,PA,Corporate,Second Class,Furniture,Chairs,173.53,-17.57,0.2,2
+2024-04-21,South,IL,Consumer,First Class,Technology,Machines,941.05,-129.13,0.15,2
+2024-12-08,West,WA,Consumer,Second Class,Furniture,Tables,711.42,54.75,0.15,10
+2024-05-12,South,IL,Home Office,Standard Class,Furniture,Chairs,441.99,-18.01,0.15,2
+2024-12-05,East,MA,Consumer,Same Day,Furniture,Chairs,1545.33,169.35,0.2,9
+2024-08-17,Central,NY,Consumer,Standard Class,Furniture,Tables,519.8,-62.67,0.3,8
+2024-07-17,East,WA,Corporate,Same Day,Office Supplies,Storage,318.12,85.23,0.1,8
+2023-04-26,East,PA,Corporate,First Class,Technology,Accessories,2334.01,495.54,0.0,5
+2024-09-06,East,PA,Home Office,First Class,Office Supplies,Paper,58.16,19.6,0.0,1
+2023-06-30,South,WA,Corporate,First Class,Furniture,Tables,1595.78,188.89,0.0,7
+2024-01-15,South,NY,Corporate,Second Class,Furniture,Chairs,190.11,-9.22,0.15,1
+2024-05-31,South,TX,Corporate,Second Class,Technology,Phones,4989.77,-40.96,0.0,7
+2024-11-07,Central,GA,Corporate,Standard Class,Technology,Phones,3199.12,,0.0,6
+2024-09-08,West,NY,Consumer,Standard Class,Technology,Machines,1413.57,130.79,0.05,5
+2024-06-12,West,NC,Consumer,Standard Class,Furniture,Chairs,1528.33,-71.95,0.1,9
+2023-08-31,West,FL,Corporate,Same Day,Technology,Machines,783.72,24.68,0.2,6
+2023-01-07,West,MA,Consumer,Standard Class,Furniture,Chairs,2195.46,,0.0,10
+2024-10-04,West,WA,Home Office,Same Day,Office Supplies,Labels,155.34,12.21,0.3,8
+2023-03-20,South,PA,Consumer,Second Class,Technology,Copiers,2228.71,-65.81,0.0,8
+2023-02-24,South,WA,Corporate,Standard Class,Furniture,Bookcases,1960.34,-235.27,0.2,9
+2023-01-06,South,FL,Home Office,First Class,Office Supplies,Labels,34.11,1.93,0.0,1
+2024-03-22,Central,WA,Consumer,Standard Class,Office Supplies,Labels,36.37,8.08,0.15,4
+2023-11-25,Central,MA,Corporate,Same Day,Office Supplies,Labels,149.63,77.06,0.0,3
+2023-03-02,East,FL,Corporate,Standard Class,Office Supplies,Binders,157.92,-9.38,0.1,5
+2024-02-14,West,PA,Home Office,Same Day,Furniture,Bookcases,1703.66,150.52,0.1,8
+2024-03-03,South,PA,Corporate,Second Class,Technology,Accessories,4643.44,682.1,0.1,10
+2023-04-13,East,TX,Home Office,Same Day,Technology,Phones,350.5,76.43,0.0,1
+2024-10-18,Central,IL,Corporate,Standard Class,Technology,Accessories,819.56,4.04,0.0,4
+2024-02-07,South,TX,Corporate,Same Day,Office Supplies,Paper,106.99,18.36,0.0,4
+2023-05-20,East,NY,Corporate,Standard Class,Furniture,Chairs,2150.79,445.65,0.0,10
+2023-12-28,East,IL,Consumer,Same Day,Office Supplies,Art,62.75,1.11,0.15,2
+2023-04-19,West,TX,Corporate,Same Day,Furniture,Bookcases,666.65,110.8,0.0,3
+2023-08-09,Central,CA,Home Office,Second Class,Furniture,Furnishings,1303.61,13.58,0.0,6
+2024-02-27,Central,NY,Corporate,Standard Class,Office Supplies,Labels,290.36,55.16,0.05,9
+2023-02-07,Central,NC,Consumer,Standard Class,Technology,Machines,1200.46,-51.97,0.1,3
+2024-11-06,Central,FL,Home Office,Standard Class,Furniture,Furnishings,916.08,156.52,0.0,6
+2024-11-03,South,FL,Home Office,Same Day,Furniture,Chairs,998.92,-233.97,0.1,5
+2024-07-23,South,WA,Home Office,Same Day,Technology,Machines,618.46,126.53,0.0,1
+2023-09-12,Central,NY,Corporate,First Class,Office Supplies,Storage,307.02,-2.37,0.2,7
+2023-01-18,South,IL,Home Office,Standard Class,Furniture,Chairs,894.81,-85.35,0.2,8
+2023-03-07,South,NC,Consumer,First Class,Technology,Accessories,704.65,11.34,0.0,2
+2023-10-27,East,IL,Home Office,Second Class,Furniture,Bookcases,113.7,-14.77,0.15,1
+2024-06-24,West,CA,Home Office,Second Class,Technology,Accessories,4263.11,-242.12,0.15,8
+2024-04-20,West,NC,Consumer,Second Class,Furniture,Chairs,1819.15,-39.12,0.15,8
+2023-08-29,Central,FL,Consumer,Second Class,Office Supplies,Storage,262.97,41.84,0.0,6
+2023-05-01,West,CA,Home Office,Standard Class,Office Supplies,Binders,563.54,-74.14,0.0,10
+2023-09-29,West,MA,Home Office,Standard Class,Technology,Machines,2655.63,504.73,0.0,4
+2023-07-29,Central,TX,Home Office,Standard Class,Office Supplies,Labels,120.52,14.43,0.0,3
+2024-06-10,West,NY,Consumer,First Class,Office Supplies,Storage,178.97,-13.91,0.2,5
+2024-07-02,Central,,Consumer,Second Class,Office Supplies,Labels,164.63,21.31,0.1,4
+2024-05-24,West,NC,Corporate,Second Class,Furniture,Chairs,137.9,11.11,0.1,1
+2024-10-29,Central,GA,Consumer,Standard Class,Technology,Accessories,854.91,,0.0,2
+2023-08-13,Central,WA,Consumer,Second Class,Technology,Machines,1358.65,245.57,0.1,4
+2024-09-18,Central,NC,Home Office,Second Class,Office Supplies,Art,199.3,73.28,0.0,4
+2024-04-02,West,MA,Home Office,Standard Class,Office Supplies,Art,108.95,0.09,0.0,3
+2023-11-29,South,MA,Consumer,Same Day,Furniture,Chairs,1479.62,394.25,0.0,8
+2024-04-07,East,TX,Home Office,Standard Class,Office Supplies,Art,48.05,12.52,0.2,3
+2024-08-05,Central,NY,Consumer,Same Day,Furniture,Furnishings,1567.34,267.87,0.0,6
+2023-08-25,South,PA,Home Office,Same Day,Technology,Machines,925.28,287.01,0.0,5
+2023-08-14,Central,TX,Consumer,Standard Class,Office Supplies,Binders,42.51,-5.74,0.0,1
+2024-02-09,Central,IL,Corporate,Same Day,Furniture,Chairs,737.99,155.6,0.1,4
+2024-04-19,South,FL,Home Office,Standard Class,Technology,Phones,990.69,191.49,0.0,2
+2024-11-27,South,MA,Home Office,Same Day,Office Supplies,Binders,43.72,6.53,0.1,3
+2024-11-11,Central,TX,Corporate,Second Class,Office Supplies,Paper,124.98,-13.33,0.15,5
+2024-09-09,East,,Corporate,Standard Class,Furniture,Chairs,2179.79,82.45,0.1,9
+2023-12-06,East,NC,Consumer,First Class,Furniture,Chairs,152.72,42.25,0.0,1
+2023-09-08,West,NC,Home Office,First Class,Office Supplies,Paper,114.13,38.3,0.2,9
+2024-05-20,Central,TX,Consumer,Same Day,Office Supplies,Binders,231.33,29.26,0.0,5
+2024-08-04,Central,TX,Corporate,Standard Class,Office Supplies,Paper,47.84,-17.29,0.0,2
+2024-06-17,West,PA,Home Office,Second Class,Furniture,Tables,1356.86,125.09,0.05,6
+2024-12-08,West,GA,Home Office,Standard Class,Technology,Copiers,3695.82,504.56,0.0,8
+2024-11-04,Central,PA,Home Office,Standard Class,Office Supplies,Binders,323.02,34.96,0.05,7
+2024-10-05,South,NY,Home Office,Second Class,Technology,Copiers,1236.55,36.35,0.0,3
+2024-12-04,South,FL,Corporate,Second Class,Furniture,Chairs,1689.97,-313.76,0.05,9
+2023-06-11,South,GA,Consumer,Second Class,Technology,Accessories,4367.02,-29.52,0.0,9
+2024-02-29,West,IL,Home Office,First Class,Technology,Phones,965.86,238.03,0.0,2
+2024-12-25,South,CA,Home Office,First Class,Office Supplies,Storage,125.78,30.58,0.0,5
+2023-08-16,South,TX,Home Office,Same Day,Technology,Phones,229.37,16.43,0.15,1
+2023-07-31,West,CA,Home Office,Standard Class,Office Supplies,Paper,580.02,46.98,0.0,10
+2023-08-08,Central,,Corporate,First Class,Technology,Machines,2530.09,-46.54,0.1,10
+2024-06-13,West,NY,Consumer,Same Day,Technology,Copiers,428.03,132.92,0.0,1
+2023-09-17,East,CA,Home Office,Standard Class,Furniture,Chairs,1169.72,257.94,0.2,6
+2023-03-24,East,MA,Corporate,Standard Class,Office Supplies,Storage,409.91,65.91,0.0,10
+2024-07-15,Central,GA,Home Office,Standard Class,Technology,Machines,652.82,195.34,0.0,2
+2024-12-12,East,GA,Home Office,First Class,Furniture,Chairs,2574.19,219.17,0.0,7
+2024-10-22,West,GA,Corporate,First Class,Furniture,Furnishings,1490.81,228.13,0.0,7
+2023-12-25,West,FL,Corporate,Standard Class,Office Supplies,Art,12.03,26.59,0.0,2
+2023-10-16,West,GA,Consumer,First Class,Furniture,Furnishings,999.32,58.49,0.1,8
+2024-08-29,Central,TX,Consumer,Standard Class,Office Supplies,Storage,152.39,31.32,0.1,8
+2024-06-09,East,CA,Home Office,Same Day,Furniture,Tables,633.09,84.56,0.0,3
+2023-01-18,South,,Corporate,Same Day,Office Supplies,Art,399.0,48.28,0.2,9
+2024-07-12,Central,GA,Corporate,Same Day,Technology,Phones,1403.92,108.07,0.15,3
+2024-04-04,South,MA,Corporate,Second Class,Technology,Copiers,782.12,83.97,0.0,3
+2023-06-14,South,GA,Home Office,Second Class,Technology,Machines,426.28,-33.92,0.1,2
+2024-07-20,South,GA,Corporate,Same Day,Office Supplies,Paper,512.68,85.71,0.0,9
+2023-04-13,West,TX,Corporate,First Class,Furniture,Tables,322.57,19.99,0.0,2
+2023-06-27,South,NY,Consumer,Standard Class,Technology,Copiers,2716.37,412.23,0.0,8
+2024-04-10,West,TX,Corporate,Second Class,Furniture,Tables,398.17,-26.8,0.2,2
+2023-04-28,East,TX,Corporate,Same Day,Office Supplies,Labels,471.91,110.01,0.0,9
+2023-03-19,Central,CA,Home Office,Second Class,Furniture,Furnishings,1142.46,60.55,0.1,6
+2024-08-31,South,GA,Home Office,Same Day,Technology,Phones,2501.67,975.25,0.1,8
+2023-09-17,Central,TX,Corporate,Second Class,Furniture,Furnishings,198.73,-11.32,0.0,1
+2023-06-01,West,PA,Consumer,First Class,Furniture,Bookcases,790.23,48.01,0.0,9
+2024-09-06,West,FL,Corporate,Same Day,Technology,Phones,1447.03,-38.22,0.0,8
+2023-09-06,South,FL,Corporate,First Class,Furniture,Bookcases,2896.46,208.33,0.05,8
+2023-04-04,East,MA,Consumer,Same Day,Furniture,Furnishings,2207.17,120.05,0.0,10
+2024-01-21,South,NY,Home Office,First Class,Furniture,Furnishings,1060.48,63.49,0.2,7
+2024-07-25,West,GA,Corporate,Standard Class,Technology,Phones,2483.81,206.95,0.0,9
+2023-03-23,West,FL,Home Office,First Class,Furniture,Tables,1865.82,-67.57,0.1,6
+2023-02-07,West,FL,Corporate,Standard Class,Technology,Phones,862.52,-41.36,0.1,5
+2024-04-14,Central,IL,Home Office,First Class,Furniture,Chairs,752.93,-80.74,0.05,6
+2024-03-05,East,WA,Corporate,Second Class,Office Supplies,Art,291.52,62.48,0.0,8
+2023-07-31,South,PA,Consumer,Standard Class,Furniture,Furnishings,1442.91,30.58,0.15,6
+2023-01-07,South,GA,Consumer,First Class,Office Supplies,Art,376.89,66.22,0.2,9
+2024-03-01,South,MA,Home Office,Second Class,Furniture,Tables,1319.67,6.49,0.05,6
+2024-01-25,South,CA,Home Office,Second Class,Furniture,Chairs,1309.99,61.76,0.05,8
+2024-08-11,East,WA,Consumer,Same Day,Furniture,Chairs,811.0,104.51,0.0,7
+2024-05-13,East,CA,Home Office,Standard Class,Technology,Copiers,3726.81,755.45,0.1,8
+2023-12-19,Central,WA,Corporate,Standard Class,Furniture,Tables,1472.13,-45.68,0.1,7
+2024-09-24,East,NY,Corporate,Second Class,Furniture,Tables,261.83,22.35,0.15,2
+2024-06-06,South,CA,Consumer,Same Day,Furniture,Furnishings,28.52,-10.06,0.0,6
+2024-05-28,Central,GA,Consumer,Same Day,Office Supplies,Storage,157.15,45.76,0.0,6
+2023-03-13,East,CA,Home Office,Same Day,Office Supplies,Paper,169.47,17.46,0.0,9
+2024-09-18,West,GA,Consumer,Standard Class,Office Supplies,Storage,221.73,14.22,0.0,8
+2023-09-16,South,TX,Home Office,Second Class,Furniture,Chairs,415.05,55.38,0.1,2
+2024-05-16,Central,GA,Consumer,Second Class,Furniture,Bookcases,622.78,72.32,0.0,2
+2024-04-07,Central,GA,Home Office,Second Class,Technology,Accessories,830.51,45.2,0.15,2
+2024-12-19,South,PA,Home Office,Standard Class,Office Supplies,Storage,310.73,104.36,0.0,6
+2023-08-01,West,GA,Consumer,Standard Class,Furniture,Chairs,2052.93,248.32,0.0,10
+2024-06-14,South,IL,Consumer,Second Class,Furniture,Tables,1532.59,116.14,0.0,9
+2023-12-04,East,WA,Corporate,First Class,Office Supplies,Paper,105.11,8.36,0.0,4
+2024-06-25,East,PA,Corporate,Second Class,Office Supplies,Binders,112.56,30.63,0.1,3
+2024-01-21,East,GA,Consumer,First Class,Technology,Copiers,564.71,45.24,0.1,2
+2023-07-19,East,PA,Home Office,Second Class,Office Supplies,Paper,185.55,41.63,0.0,4
+2024-11-13,West,GA,Consumer,Same Day,Furniture,Furnishings,2044.78,-201.55,0.2,9
+2023-01-27,East,MA,Consumer,First Class,Furniture,Chairs,2157.97,119.61,0.15,8
+2024-12-10,West,CA,Home Office,Second Class,Furniture,Furnishings,587.66,25.32,0.2,3
+2024-03-20,Central,PA,Corporate,Second Class,Office Supplies,Labels,91.56,24.17,0.3,3
+2023-08-20,West,FL,Consumer,Same Day,Technology,Phones,2522.31,486.16,0.1,6
+2023-10-20,South,TX,Consumer,Same Day,Furniture,Chairs,846.01,171.09,0.1,4
+2024-10-18,East,FL,Corporate,Same Day,Office Supplies,Labels,145.83,43.82,0.0,4
+2023-03-27,Central,IL,Consumer,Second Class,Office Supplies,Art,31.0,-10.74,0.2,1
+2023-12-09,West,CA,Corporate,Second Class,Office Supplies,Paper,70.37,30.8,0.0,2
+2023-08-07,Central,FL,Consumer,Same Day,Technology,Machines,606.36,108.49,0.0,1
+2023-03-01,Central,PA,Home Office,Same Day,Office Supplies,Art,141.54,45.47,0.15,7
+2023-01-16,East,FL,Home Office,Second Class,Technology,Copiers,654.58,22.49,0.0,3
+2024-03-19,West,MA,Home Office,Standard Class,Furniture,Bookcases,309.09,-31.53,0.0,1
+2024-02-14,West,MA,Consumer,First Class,Office Supplies,Labels,394.17,65.24,0.0,10
+2024-09-07,East,GA,Home Office,Standard Class,Furniture,Tables,4.78,16.2,0.0,1
+2023-08-13,East,TX,Home Office,Second Class,Furniture,Bookcases,2727.34,669.21,0.0,9
+2024-12-25,South,FL,Home Office,Same Day,Furniture,Chairs,132.6,28.74,0.0,1
+2023-10-21,East,TX,Corporate,Same Day,Technology,Phones,1278.69,134.38,0.2,5
+2024-05-23,West,NY,Home Office,Second Class,Technology,Accessories,727.35,18.79,0.2,2
+2023-08-05,South,FL,Consumer,Same Day,Furniture,Chairs,2508.43,494.25,0.0,8
+2024-01-04,East,TX,Corporate,First Class,Office Supplies,Storage,152.93,52.87,0.15,8
+2024-10-26,South,PA,Corporate,Second Class,Furniture,Bookcases,1539.13,39.18,0.0,5
+2023-04-22,South,NY,Home Office,First Class,Furniture,Chairs,1067.15,-25.95,0.1,7
+2023-05-20,Central,FL,Corporate,Second Class,Technology,Machines,2048.08,219.16,0.0,10
+2023-09-10,Central,TX,Corporate,First Class,Furniture,Bookcases,1812.98,12.85,0.1,8
+2023-10-19,Central,NC,Consumer,Standard Class,Furniture,Bookcases,925.53,-132.52,0.1,9
+2024-07-26,East,,Corporate,Standard Class,Furniture,Tables,3017.17,272.63,0.05,10
+2023-05-17,West,PA,Consumer,Standard Class,Technology,Machines,4800.84,1151.41,0.05,9
+2024-06-07,West,MA,Home Office,Standard Class,Office Supplies,Labels,444.99,26.27,0.05,10
+2023-01-16,East,FL,Home Office,First Class,Technology,Phones,523.57,19.44,0.05,2
+2024-01-29,Central,WA,Corporate,First Class,Office Supplies,Art,34.33,23.02,0.2,1
+2024-08-30,East,NY,Consumer,First Class,Technology,Accessories,5915.94,694.26,0.0,10
+2024-12-26,East,NC,Consumer,Second Class,Furniture,Tables,264.03,8.34,0.1,1
+2023-02-28,South,MA,Corporate,Standard Class,Office Supplies,Storage,111.32,4.78,0.15,8
+2023-09-15,East,TX,Corporate,Second Class,Technology,Accessories,693.86,-25.22,0.05,2
+2024-11-15,South,NC,Corporate,Same Day,Office Supplies,Storage,252.56,50.15,0.05,7
+2024-11-04,South,NY,Corporate,Second Class,Furniture,Furnishings,783.29,87.19,0.05,3
+2024-10-20,Central,FL,Consumer,Second Class,Technology,Copiers,2257.67,170.9,0.0,4
+2024-03-25,East,GA,Consumer,Same Day,Office Supplies,Binders,321.05,25.95,0.15,8
+2023-02-19,South,FL,Consumer,Second Class,Furniture,Furnishings,2461.41,78.44,0.05,8
+2024-02-18,East,FL,Consumer,Second Class,Office Supplies,Labels,128.31,6.49,0.0,9
+2023-03-30,West,NY,Home Office,Same Day,Technology,Copiers,915.73,-21.71,0.15,4
+2023-12-22,Central,NY,Consumer,Same Day,Office Supplies,Paper,232.63,-5.91,0.3,9
+2024-02-14,Central,FL,Consumer,Second Class,Office Supplies,Labels,193.1,17.06,0.0,3
+2023-10-23,East,PA,Corporate,First Class,Office Supplies,Storage,302.52,50.54,0.0,9
+2024-06-01,West,WA,Consumer,First Class,Furniture,Tables,536.34,-52.85,0.05,3
+2024-09-21,West,GA,Corporate,Same Day,Furniture,Chairs,308.39,15.37,0.05,2
+2024-01-07,Central,IL,Corporate,First Class,Office Supplies,Storage,142.98,-36.36,0.2,7
+2023-07-27,East,CA,Consumer,Same Day,Furniture,Furnishings,93.32,5.55,0.15,1
+2023-06-11,West,TX,Consumer,Standard Class,Technology,Copiers,3632.87,,0.05,7
+2024-01-21,Central,GA,Home Office,Second Class,Office Supplies,Art,142.22,25.87,0.3,8
+2024-10-22,East,TX,Consumer,Standard Class,Furniture,Furnishings,1281.38,11.56,0.0,7
+2024-03-21,East,PA,Home Office,Same Day,Technology,Machines,823.33,223.64,0.05,8
+2023-09-16,Central,WA,Home Office,First Class,Office Supplies,Paper,210.55,56.32,0.0,4
+2023-02-25,South,TX,Home Office,Second Class,Office Supplies,Paper,156.34,19.44,0.15,5
+2023-06-06,West,NC,Corporate,Standard Class,Office Supplies,Storage,61.84,4.23,0.0,2
+2023-03-29,West,WA,Consumer,Second Class,Furniture,Bookcases,88.6,-18.49,0.0,1
+2024-05-31,East,WA,Consumer,Standard Class,Technology,Machines,3308.3,329.54,0.1,7
+2023-08-13,East,MA,Corporate,Same Day,Office Supplies,Paper,228.9,0.98,0.3,7
+2023-08-30,East,NC,Home Office,Standard Class,Furniture,Furnishings,285.46,-22.88,0.1,1
+2023-12-14,West,WA,Corporate,First Class,Office Supplies,Storage,130.96,-31.89,0.05,3
+2024-09-01,East,MA,Consumer,Same Day,Technology,Phones,1528.91,295.24,0.0,3
+2024-08-04,Central,WA,Consumer,Second Class,Technology,Phones,232.37,29.9,0.0,1
+2024-09-04,West,TX,Consumer,First Class,Technology,Phones,1435.32,483.04,0.1,5
+2023-05-08,Central,GA,Home Office,Second Class,Technology,Phones,1773.71,188.81,0.0,7
+2024-10-30,Central,NC,Home Office,First Class,Furniture,Tables,1773.01,-278.98,0.0,7
+2024-04-25,Central,GA,Corporate,Standard Class,Furniture,Chairs,1566.67,313.07,0.0,8
+2023-11-15,East,WA,Corporate,Second Class,Office Supplies,Art,216.97,16.69,0.1,5
+2023-09-30,West,CA,Corporate,Standard Class,Furniture,Furnishings,1417.8,-23.68,0.1,8
+2023-08-18,Central,TX,Home Office,Same Day,Technology,Phones,1431.97,316.66,0.0,9
+2024-08-09,West,FL,Consumer,Standard Class,Furniture,Furnishings,591.1,80.67,0.0,4
+2023-03-12,South,NY,Consumer,Same Day,Office Supplies,Paper,312.8,35.13,0.1,7
+2023-12-06,West,FL,Home Office,First Class,Technology,Machines,4162.93,184.17,0.2,9
+2023-06-11,East,TX,Consumer,Same Day,Technology,Machines,3291.15,31.23,0.1,7
+2023-01-04,West,GA,Corporate,First Class,Furniture,Chairs,1275.52,321.09,0.0,7
+2023-07-04,East,CA,Corporate,First Class,Technology,Machines,2092.77,10.93,0.2,5
+2023-01-12,West,NY,Corporate,Standard Class,Office Supplies,Labels,15.39,,0.15,1
+2024-08-13,East,NY,Corporate,Standard Class,Office Supplies,Paper,47.39,3.18,0.0,1
+2023-06-19,East,NC,Consumer,Standard Class,Office Supplies,Binders,316.01,15.53,0.3,7
+2023-01-28,Central,NC,Corporate,Same Day,Technology,Accessories,3060.87,303.76,0.0,5
+2023-06-29,Central,GA,Corporate,First Class,Furniture,Bookcases,922.86,,0.05,4
+2024-09-12,West,TX,Consumer,Standard Class,Furniture,Chairs,697.59,74.34,0.0,2
+2023-02-24,West,NY,Home Office,Second Class,Office Supplies,Labels,327.83,66.74,0.1,8
+2023-04-07,Central,NY,Corporate,Standard Class,Office Supplies,Binders,82.42,-16.97,0.2,2
+2024-10-06,Central,MA,Consumer,Second Class,Furniture,Furnishings,530.63,54.59,0.05,9
+2023-07-20,Central,CA,Consumer,Standard Class,Furniture,Chairs,1121.02,160.07,0.0,7
+2023-08-17,Central,WA,Consumer,First Class,Technology,Copiers,3549.24,417.99,0.15,8
+2023-04-28,East,CA,Home Office,First Class,Furniture,Bookcases,1542.77,531.08,0.0,5
+2024-11-30,West,CA,Home Office,Second Class,Furniture,Chairs,1879.78,502.13,0.0,10
+2024-01-24,Central,IL,Home Office,First Class,Office Supplies,Paper,24.99,-16.33,0.1,1
+2023-05-27,South,NC,Home Office,Second Class,Furniture,Furnishings,1577.57,450.32,0.0,6
+2024-08-12,West,GA,Home Office,First Class,Furniture,Tables,42.05,3.94,0.0,9
+2024-01-20,East,TX,Home Office,Standard Class,Furniture,Tables,802.67,180.65,0.0,5
+2023-04-02,West,FL,Home Office,Second Class,Office Supplies,Art,354.95,,0.0,7
+2024-04-26,South,NY,Corporate,Second Class,Furniture,Furnishings,565.59,-19.24,0.15,3
+2024-10-04,East,MA,Corporate,First Class,Furniture,Furnishings,255.18,21.24,0.1,1
+2023-12-30,South,IL,Consumer,Same Day,Technology,Machines,1774.06,407.03,0.0,6
+2023-11-15,Central,,Consumer,Same Day,Technology,Phones,2994.3,254.21,0.15,9
+2023-11-09,South,PA,Home Office,First Class,Furniture,Bookcases,3047.73,334.75,0.0,10
+2023-02-04,East,CA,Home Office,Second Class,Furniture,Furnishings,666.58,3.79,0.1,4
+2024-04-08,South,NY,Consumer,Same Day,Furniture,Furnishings,307.88,-3.77,0.15,1
+2023-12-20,West,WA,Home Office,Same Day,Technology,Accessories,1268.03,298.69,0.05,5
+2023-09-06,Central,WA,Consumer,Same Day,Technology,Copiers,2631.69,324.98,0.1,7
+2023-06-18,Central,IL,Home Office,Same Day,Office Supplies,Paper,391.82,172.3,0.0,9
+2023-12-06,West,CA,Corporate,Same Day,Office Supplies,Art,303.51,,0.3,10
+2024-09-07,East,PA,Corporate,Second Class,Technology,Copiers,2330.15,645.44,0.0,5
+2023-08-06,South,NC,Corporate,Standard Class,Technology,Copiers,646.18,185.38,0.0,2
+2023-04-28,East,MA,Consumer,Same Day,Office Supplies,Labels,303.14,25.86,0.0,6
+2024-03-17,Central,TX,Consumer,Same Day,Technology,Phones,3928.88,-291.25,0.15,10
+2023-07-26,West,IL,Corporate,Second Class,Furniture,Furnishings,758.07,140.55,0.1,3
+2023-03-25,West,IL,Home Office,Same Day,Office Supplies,Paper,186.62,31.88,0.0,9
+2023-01-04,Central,GA,Home Office,Standard Class,Office Supplies,Labels,27.0,25.49,0.0,1
+2024-02-25,Central,NC,Corporate,Second Class,Office Supplies,Binders,91.55,7.73,0.3,4
+2024-10-30,Central,GA,Consumer,Standard Class,Furniture,Chairs,2392.0,-291.19,0.1,10
+2024-06-05,East,IL,Consumer,Same Day,Office Supplies,Binders,36.1,12.75,0.15,1
+2024-07-11,West,NC,Home Office,Standard Class,Office Supplies,Binders,46.81,28.62,0.2,5
+2023-09-02,East,NC,Home Office,Second Class,Furniture,Bookcases,775.44,137.6,0.1,4
+2023-02-15,Central,GA,Consumer,Standard Class,Technology,Accessories,868.01,6.63,0.0,5
+2024-07-29,Central,TX,Consumer,Same Day,Technology,Accessories,1546.54,234.02,0.0,3
+2024-08-19,West,CA,Home Office,First Class,Technology,Machines,3069.37,-334.43,0.3,8
+2024-02-19,Central,GA,Home Office,Same Day,Furniture,Tables,701.11,-13.53,0.15,9
+2024-10-22,East,IL,Home Office,Same Day,Furniture,Tables,1874.93,-15.47,0.15,8
+2024-09-21,South,NC,Home Office,Second Class,Office Supplies,Paper,32.84,15.21,0.05,1
+2023-04-21,South,FL,Corporate,Second Class,Office Supplies,Binders,129.14,25.21,0.0,3
+2024-04-28,South,IL,Corporate,Same Day,Office Supplies,Storage,96.31,-2.06,0.0,8
+2023-05-23,South,MA,Corporate,Standard Class,Technology,Accessories,2383.64,573.64,0.0,7
+2023-01-12,West,NY,Consumer,Standard Class,Furniture,Chairs,945.86,177.86,0.0,4
+2024-10-04,Central,FL,Consumer,Standard Class,Technology,Accessories,2903.61,375.77,0.0,4
+2023-09-26,Central,NC,Consumer,Second Class,Furniture,Tables,1954.23,269.36,0.1,10
+2024-07-10,South,NC,Corporate,Second Class,Office Supplies,Art,112.97,30.4,0.1,7
+2024-09-10,West,FL,Corporate,First Class,Furniture,Chairs,2419.01,,0.0,9
+2023-07-23,Central,MA,Consumer,Second Class,Furniture,Bookcases,561.42,41.48,0.0,5
+2024-08-19,West,IL,Corporate,First Class,Office Supplies,Labels,122.51,13.78,0.05,8
+2024-06-04,Central,GA,Home Office,Same Day,Technology,Copiers,1512.02,469.61,0.0,4
+2023-12-02,South,CA,Corporate,First Class,Technology,Machines,1778.76,310.76,0.05,6
+2023-12-24,East,TX,Home Office,Same Day,Furniture,Tables,3110.15,272.79,0.0,10
+2024-05-29,East,IL,Corporate,Second Class,Furniture,Tables,1580.33,-36.87,0.1,4
+2023-08-24,East,NC,Home Office,Standard Class,Technology,Machines,625.47,168.87,0.0,3
+2023-02-12,West,CA,Corporate,Second Class,Office Supplies,Binders,132.64,5.38,0.0,7
+2024-06-08,East,PA,Corporate,Standard Class,Office Supplies,Paper,31.83,-13.08,0.0,1
+2023-11-14,East,IL,Consumer,Second Class,Furniture,Furnishings,1387.39,-180.85,0.3,10
+2023-04-07,East,PA,Corporate,First Class,Furniture,Tables,1429.0,132.2,0.0,9
+2023-05-19,South,TX,Corporate,Standard Class,Office Supplies,Storage,275.41,37.08,0.0,6
+2023-07-05,South,MA,Corporate,First Class,Technology,Copiers,1428.84,268.5,0.2,5
+2023-01-31,South,MA,Home Office,Second Class,Office Supplies,Art,62.54,-9.48,0.2,2
+2023-12-25,West,CA,Corporate,Same Day,Furniture,Furnishings,397.76,-29.25,0.2,3
+2024-04-25,West,NC,Home Office,First Class,Technology,Machines,941.08,2.85,0.0,2
+2024-11-12,West,TX,Consumer,Second Class,Office Supplies,Paper,185.09,23.28,0.0,8
+2024-02-25,South,TX,Corporate,Standard Class,Furniture,Chairs,1330.06,134.4,0.1,4
+2024-05-08,East,WA,Home Office,First Class,Furniture,Bookcases,3047.89,295.48,0.05,10
+2024-12-04,West,WA,Corporate,Second Class,Technology,Machines,1912.17,146.56,0.2,8
+2024-07-25,Central,CA,Consumer,Second Class,Furniture,Bookcases,1170.79,122.06,0.0,6
+2024-01-09,West,NY,Corporate,Second Class,Furniture,Chairs,1686.26,175.97,0.0,7
+2023-06-18,East,WA,Corporate,First Class,Office Supplies,Paper,60.17,6.48,0.0,9
+2023-08-08,South,CA,Consumer,Second Class,Technology,Machines,1741.97,,0.1,6
+2024-12-09,South,CA,Corporate,Standard Class,Technology,Phones,432.24,94.54,0.05,1
+2024-05-06,East,NY,Home Office,Standard Class,Technology,Phones,3330.08,805.92,0.0,9
+2023-06-24,West,WA,Consumer,Second Class,Furniture,Chairs,915.51,173.67,0.0,6
+2024-08-25,East,NC,Corporate,Same Day,Technology,Copiers,558.62,99.28,0.05,2
+2024-08-12,South,MA,Corporate,First Class,Office Supplies,Art,279.0,,0.15,8
+2023-07-20,West,IL,Consumer,Standard Class,Furniture,Chairs,1295.41,93.07,0.15,6
+2024-01-09,South,FL,Home Office,First Class,Technology,Copiers,954.11,78.6,0.15,5
+2024-10-17,West,PA,Corporate,First Class,Technology,Phones,1418.39,339.1,0.1,4
+2023-07-09,East,WA,Consumer,Standard Class,Technology,Copiers,3321.19,1463.6,0.0,9
+2024-06-15,East,CA,Consumer,Standard Class,Office Supplies,Storage,140.91,31.17,0.2,4
+2023-01-15,South,PA,Home Office,Second Class,Office Supplies,Labels,165.25,30.08,0.1,6
+2024-04-17,South,NY,Consumer,Standard Class,Technology,Accessories,3207.19,162.45,0.0,9
+2024-12-26,South,IL,Corporate,Same Day,Technology,Copiers,2704.37,779.11,0.0,9
+2024-04-03,Central,PA,Home Office,Standard Class,Technology,Copiers,1206.66,128.71,0.3,7
+2023-03-03,East,IL,Home Office,First Class,Furniture,Chairs,1311.46,43.65,0.0,8
+2024-01-03,West,CA,Corporate,Standard Class,Technology,Copiers,1511.16,292.34,0.0,6
+2024-09-11,South,WA,Home Office,Same Day,Technology,Copiers,266.96,120.1,0.0,1
+2024-06-06,Central,PA,Consumer,Standard Class,Office Supplies,Paper,315.48,17.4,0.05,8
+2023-07-05,West,CA,Corporate,Standard Class,Office Supplies,Binders,121.23,28.01,0.0,3
+2023-08-15,West,TX,Corporate,Second Class,Office Supplies,Binders,29.95,-12.95,0.2,4
+2024-02-21,South,FL,Corporate,First Class,Technology,Copiers,1162.83,176.13,0.0,6
+2024-05-02,East,FL,Home Office,Standard Class,Office Supplies,Binders,226.44,-47.47,0.3,7
+2024-10-19,East,IL,Corporate,Same Day,Office Supplies,Labels,92.87,1.23,0.1,5
+2024-12-30,Central,GA,Home Office,Same Day,Furniture,Furnishings,548.72,64.37,0.0,2
+2024-07-29,West,GA,Consumer,Standard Class,Office Supplies,Paper,301.03,17.3,0.0,5
+2024-04-17,West,PA,Home Office,Second Class,Office Supplies,Art,149.15,-2.19,0.0,3
+2024-12-27,Central,MA,Home Office,Same Day,Office Supplies,Paper,103.93,36.47,0.05,7
+2024-05-14,West,GA,Consumer,Second Class,Office Supplies,Paper,429.29,122.42,0.0,10
+2024-09-21,South,FL,Corporate,First Class,Office Supplies,Binders,204.92,-12.18,0.3,8
+2024-11-04,Central,NC,Corporate,Second Class,Furniture,Furnishings,307.74,68.09,0.0,2
+2024-11-22,South,WA,Home Office,Same Day,Technology,Copiers,2583.24,502.33,0.05,8
+2023-04-07,South,PA,Home Office,Second Class,Furniture,Chairs,367.56,6.11,0.0,4
+2024-06-08,East,IL,Consumer,Same Day,Furniture,Furnishings,449.7,94.02,0.1,4
+2024-04-18,South,WA,Home Office,First Class,Technology,Machines,702.39,-26.36,0.1,2
+2024-05-29,Central,NY,Home Office,Standard Class,Technology,Accessories,2514.01,129.05,0.0,7
+2023-05-21,East,TX,Home Office,Second Class,Technology,Accessories,4052.4,-35.88,0.15,9
+2024-08-23,South,IL,Corporate,Second Class,Furniture,Chairs,1487.14,227.59,0.0,6
+2023-01-29,East,GA,Corporate,Standard Class,Technology,Phones,4279.31,343.9,0.2,9
+2024-06-17,East,IL,Corporate,First Class,Technology,Machines,1152.78,-116.16,0.1,4
+2024-09-07,West,IL,Home Office,Standard Class,Office Supplies,Storage,99.76,40.51,0.0,2
+2023-02-12,Central,CA,Corporate,Standard Class,Office Supplies,Storage,344.4,113.75,0.0,6
+2023-10-22,South,NC,Consumer,Second Class,Office Supplies,Paper,211.83,50.61,0.1,10
+2024-02-08,East,WA,Consumer,Standard Class,Office Supplies,Storage,120.13,-7.7,0.15,7
+2024-04-07,South,FL,Corporate,Standard Class,Technology,Machines,1403.28,376.91,0.05,6
+2023-02-02,Central,NY,Consumer,Second Class,Office Supplies,Binders,125.43,31.4,0.0,5
+2023-06-10,Central,CA,Corporate,Same Day,Technology,Machines,1560.03,255.11,0.1,4
+2024-12-31,East,WA,Corporate,Second Class,Technology,Machines,1800.05,212.54,0.0,8
+2023-10-24,Central,NC,Consumer,First Class,Furniture,Bookcases,1235.81,77.29,0.2,6
+2023-12-12,Central,TX,Corporate,First Class,Technology,Accessories,1477.84,569.24,0.0,5
+2024-05-09,South,NC,Home Office,Standard Class,Office Supplies,Binders,75.56,3.82,0.0,2
+2023-11-10,East,FL,Home Office,Same Day,Furniture,Chairs,1446.35,13.22,0.15,8
+2023-04-01,South,NC,Consumer,Second Class,Technology,Machines,3365.14,,0.0,7
+2024-06-01,Central,WA,Consumer,First Class,Technology,Phones,4412.39,1332.88,0.0,7
+2023-03-21,Central,FL,Home Office,Second Class,Office Supplies,Labels,101.9,14.57,0.0,3
+2024-06-04,West,NC,Corporate,Second Class,Technology,Phones,5317.17,1051.18,0.1,9
+2024-10-27,South,FL,Home Office,Second Class,Furniture,Furnishings,1233.59,39.99,0.1,8
+2024-04-24,West,WA,Consumer,First Class,Office Supplies,Paper,290.12,90.08,0.1,8
+2023-10-19,South,MA,Corporate,Standard Class,Furniture,Bookcases,2427.5,488.78,0.05,10
+2024-10-03,South,IL,Corporate,Standard Class,Technology,Phones,3713.39,160.15,0.0,9
+2023-01-09,West,MA,Consumer,Second Class,Office Supplies,Binders,200.15,35.77,0.1,7
+2023-08-09,South,MA,Consumer,Same Day,Technology,Phones,1344.22,239.58,0.0,4
+2023-07-15,Central,FL,Corporate,Second Class,Office Supplies,Storage,133.19,25.36,0.0,3
+2024-04-22,West,NC,Corporate,Same Day,Technology,Copiers,1054.7,187.64,0.0,8
+2023-12-25,Central,FL,Home Office,Second Class,Office Supplies,Labels,338.3,-7.16,0.2,9
+2024-09-13,South,,Consumer,Standard Class,Technology,Copiers,2453.67,688.25,0.0,7
+2023-11-04,East,NC,Consumer,Same Day,Office Supplies,Paper,466.0,103.17,0.0,9
+2024-05-29,Central,WA,Home Office,First Class,Office Supplies,Binders,71.14,21.73,0.0,2
+2023-10-03,West,PA,Corporate,Second Class,Furniture,Tables,1010.41,,0.3,6
+2023-09-21,East,,Home Office,Same Day,Furniture,Tables,877.41,-25.43,0.0,8
+2023-01-11,Central,PA,Home Office,First Class,Office Supplies,Labels,422.93,88.11,0.05,9
+2024-05-16,South,GA,Corporate,Standard Class,Office Supplies,Art,289.0,14.62,0.2,8
+2023-03-19,West,WA,Consumer,First Class,Technology,Copiers,241.56,27.68,0.0,1
+2024-01-19,East,FL,Consumer,Standard Class,Technology,Phones,3944.46,-810.03,0.1,9
+2024-07-16,West,PA,Consumer,First Class,Furniture,Chairs,1324.17,236.46,0.0,5
+2024-01-02,East,FL,Home Office,Second Class,Office Supplies,Art,428.35,116.46,0.0,8
+2023-06-30,East,PA,Corporate,Standard Class,Furniture,Bookcases,1182.77,-50.97,0.1,6
+2023-08-18,Central,GA,Home Office,First Class,Furniture,Bookcases,387.95,33.63,0.1,2
+2024-09-01,East,MA,Consumer,Second Class,Office Supplies,Binders,56.07,27.52,0.0,1
+2024-02-26,West,FL,Consumer,Second Class,Office Supplies,Binders,71.95,20.94,0.0,3
+2023-09-18,East,NY,Consumer,Standard Class,Technology,Machines,3738.45,1030.3,0.0,10
+2024-12-12,West,PA,Consumer,Second Class,Technology,Accessories,2604.79,297.92,0.1,5
+2023-11-22,South,FL,Corporate,Same Day,Technology,Copiers,1393.46,185.96,0.0,5
+2024-10-14,South,IL,Consumer,Same Day,Furniture,Tables,768.28,78.97,0.2,10
+2024-07-10,South,CA,Consumer,Second Class,Technology,Machines,843.19,288.09,0.0,4
+2023-10-15,Central,TX,Home Office,Same Day,Technology,Copiers,4691.81,798.67,0.0,10
+2023-01-28,South,PA,Corporate,Second Class,Technology,Phones,616.39,174.32,0.0,3
+2023-12-28,East,FL,Home Office,First Class,Technology,Machines,198.18,-14.29,0.0,1
+2023-11-23,East,FL,Corporate,Second Class,Furniture,Furnishings,974.63,179.23,0.1,7
+2024-05-25,Central,GA,Home Office,First Class,Furniture,Bookcases,477.19,62.54,0.2,3
+2023-07-30,South,NC,Corporate,First Class,Furniture,Chairs,314.93,68.21,0.2,2
+2024-03-08,Central,TX,Consumer,First Class,Office Supplies,Art,151.01,8.22,0.1,3
+2024-04-28,East,TX,Consumer,Standard Class,Office Supplies,Storage,175.03,31.81,0.05,10
+2023-03-12,East,MA,Corporate,First Class,Furniture,Chairs,679.36,19.63,0.0,4
+2024-05-17,West,TX,Corporate,Standard Class,Technology,Copiers,3477.49,617.68,0.0,5
+2023-04-07,Central,MA,Home Office,Same Day,Furniture,Furnishings,2816.83,505.89,0.1,10
+2023-02-03,South,FL,Home Office,Standard Class,Furniture,Chairs,2474.14,-340.26,0.15,9
+2023-01-29,Central,PA,Corporate,First Class,Technology,Phones,4232.41,1031.22,0.05,10
+2023-08-04,East,IL,Consumer,Same Day,Furniture,Furnishings,66.28,6.67,0.05,2
+2023-03-12,West,,Corporate,First Class,Office Supplies,Labels,10.58,30.55,0.0,1
+2024-01-02,West,NC,Home Office,First Class,Technology,Phones,1585.11,146.76,0.15,4
+2023-12-08,Central,NY,Corporate,Same Day,Office Supplies,Paper,110.51,16.83,0.0,2
+2024-03-29,East,MA,Corporate,Standard Class,Office Supplies,Binders,173.65,68.89,0.0,6
+2024-08-18,Central,FL,Home Office,Second Class,Office Supplies,Labels,118.5,23.04,0.0,8
+2024-02-27,West,GA,Consumer,Same Day,Technology,Copiers,2897.8,659.6,0.05,7
+2023-09-10,Central,TX,Consumer,Standard Class,Furniture,Furnishings,833.27,48.62,0.0,4
+2024-08-17,East,NC,Home Office,First Class,Office Supplies,Labels,117.22,11.9,0.0,4
+2024-06-24,Central,NY,Corporate,Same Day,Furniture,Bookcases,899.03,,0.05,3
+2023-01-25,West,PA,Consumer,First Class,Office Supplies,Storage,190.87,31.5,0.0,6
+2024-03-18,East,PA,Corporate,First Class,Technology,Accessories,3350.86,74.41,0.1,7
+2023-04-30,Central,FL,Home Office,Standard Class,Technology,Copiers,2879.88,-172.06,0.15,8
+2024-01-11,West,CA,Consumer,First Class,Office Supplies,Binders,242.16,41.67,0.0,6
+2023-04-06,West,FL,Home Office,First Class,Furniture,Tables,360.69,59.14,0.0,3
+2023-02-03,East,WA,Home Office,First Class,Technology,Accessories,343.78,62.16,0.1,9
+2024-12-22,Central,NC,Consumer,Same Day,Office Supplies,Paper,221.47,35.54,0.0,9
+2023-07-04,Central,WA,Consumer,Standard Class,Furniture,Bookcases,1687.03,-64.28,0.1,9
+2024-12-02,South,NC,Corporate,First Class,Furniture,Tables,2191.22,-65.29,0.15,10
+2024-01-12,South,PA,Consumer,Same Day,Furniture,Chairs,242.35,11.13,0.15,2
+2023-08-16,West,CA,Consumer,Second Class,Office Supplies,Labels,384.47,17.12,0.2,7
+2024-09-23,South,WA,Consumer,Same Day,Office Supplies,Art,59.83,18.56,0.0,1
+2023-08-26,Central,IL,Consumer,Standard Class,Technology,Accessories,15.81,-35.85,0.0,3
+2024-08-18,South,PA,Consumer,Same Day,Technology,Phones,1492.97,441.29,0.0,6
+2023-04-06,South,NC,Corporate,Standard Class,Furniture,Bookcases,625.98,-1.3,0.15,9
+2024-04-27,Central,WA,Corporate,Same Day,Office Supplies,Art,151.97,42.54,0.0,4
+2023-09-04,South,MA,Home Office,First Class,Technology,Phones,2828.8,-0.8,0.1,7
+2023-12-17,Central,IL,Consumer,Standard Class,Office Supplies,Paper,69.69,15.38,0.1,2
+2023-06-19,East,NC,Home Office,Same Day,Technology,Copiers,2063.47,187.09,0.0,5
+2024-05-31,East,NC,Home Office,Same Day,Technology,Machines,4624.24,889.36,0.0,9
+2024-02-21,East,PA,Consumer,First Class,Technology,Copiers,2753.81,-111.68,0.0,7
+2023-02-26,East,IL,Consumer,Second Class,Office Supplies,Art,95.88,-1.0,0.1,2
+2023-12-16,East,CA,Home Office,Same Day,Technology,Phones,2987.79,522.8,0.1,10
+2023-05-31,South,GA,Corporate,Standard Class,Technology,Phones,4125.3,1859.57,0.05,8
+2024-02-08,West,MA,Corporate,Second Class,Office Supplies,Storage,150.57,9.84,0.15,8
+2024-01-01,South,TX,Home Office,Same Day,Office Supplies,Labels,32.64,-20.17,0.3,1
+2023-06-16,Central,FL,Corporate,First Class,Technology,Phones,2160.09,629.37,0.0,9
+2024-08-31,East,NC,Corporate,Second Class,Furniture,Bookcases,999.71,-31.09,0.0,6
+2023-02-24,South,MA,Consumer,Second Class,Office Supplies,Art,321.17,54.61,0.0,8
+2023-01-10,Central,TX,Home Office,First Class,Furniture,Bookcases,2485.44,527.24,0.0,9
+2024-05-14,South,NY,Corporate,Same Day,Technology,Copiers,1712.66,-154.83,0.1,4
+2024-12-18,South,FL,Corporate,Same Day,Furniture,Furnishings,1679.27,17.02,0.1,8
+2023-12-06,South,MA,Corporate,Same Day,Technology,Phones,5136.6,1466.75,0.15,9
+2024-10-30,South,CA,Corporate,Same Day,Office Supplies,Labels,136.77,25.24,0.0,3
+2023-11-15,Central,NY,Home Office,Second Class,Furniture,Bookcases,2028.64,313.91,0.0,9
+2023-07-25,East,PA,Home Office,Second Class,Technology,Accessories,3074.45,630.56,0.05,9
+2023-03-31,Central,NC,Home Office,First Class,Office Supplies,Paper,31.66,23.06,0.15,1
+2024-09-13,West,NY,Consumer,First Class,Technology,Phones,180.3,11.82,0.1,2
+2024-02-05,South,NC,Consumer,Same Day,Technology,Accessories,3414.07,529.45,0.3,10
+2023-02-23,South,WA,Corporate,Second Class,Technology,Phones,2177.19,348.48,0.0,9
+2023-01-28,East,FL,Consumer,Second Class,Furniture,Bookcases,1307.61,119.22,0.0,8
+2024-07-25,East,MA,Corporate,First Class,Furniture,Bookcases,1671.13,-136.46,0.15,7
+2023-06-03,East,TX,Corporate,Second Class,Office Supplies,Binders,48.08,0.32,0.2,1
+2023-01-07,Central,WA,Corporate,Same Day,Office Supplies,Storage,31.47,-2.26,0.0,4
+2023-10-11,South,NY,Corporate,First Class,Technology,Phones,1236.84,69.31,0.1,8
+2023-03-19,West,PA,Corporate,Same Day,Office Supplies,Binders,159.21,-0.62,0.3,5
+2024-01-16,East,MA,Corporate,First Class,Office Supplies,Paper,270.48,42.57,0.0,6
+2023-02-04,East,NC,Corporate,First Class,Office Supplies,Binders,75.22,-12.17,0.0,5
+2024-03-30,West,IL,Home Office,First Class,Furniture,Furnishings,542.44,97.27,0.1,6
+2023-06-24,West,IL,Consumer,Same Day,Furniture,Chairs,1342.7,333.13,0.0,5
+2024-04-26,East,FL,Corporate,First Class,Technology,Accessories,3015.26,442.8,0.0,9
+2023-10-16,Central,CA,Corporate,Standard Class,Office Supplies,Art,324.61,68.16,0.0,8
+2023-07-16,West,PA,Corporate,Same Day,Office Supplies,Art,303.48,21.07,0.2,10
+2024-11-15,West,FL,Home Office,First Class,Office Supplies,Binders,460.98,58.35,0.0,8
+2023-04-12,Central,FL,Consumer,First Class,Furniture,Bookcases,2248.44,471.27,0.05,8
+2024-06-30,Central,IL,Consumer,Second Class,Furniture,Chairs,813.29,67.66,0.2,5
+2024-01-21,South,FL,Home Office,Same Day,Furniture,Furnishings,914.9,76.41,0.0,5
+2024-10-07,West,CA,Corporate,Second Class,Office Supplies,Labels,239.2,81.86,0.05,6
+2023-10-08,Central,TX,Consumer,First Class,Office Supplies,Labels,29.49,-12.26,0.3,1
+2023-04-11,South,MA,Corporate,First Class,Office Supplies,Art,59.92,2.15,0.2,2
+2023-10-03,Central,IL,Consumer,Same Day,Office Supplies,Art,60.71,34.8,0.05,2
+2023-03-23,East,IL,Corporate,First Class,Furniture,Chairs,222.69,7.26,0.15,1
+2023-03-28,West,IL,Corporate,First Class,Technology,Copiers,3577.16,773.76,0.0,8
+2024-03-09,South,CA,Corporate,First Class,Office Supplies,Paper,342.52,89.79,0.0,6
+2023-07-02,Central,FL,Corporate,Second Class,Furniture,Bookcases,1194.34,8.22,0.0,8
+2023-03-08,Central,FL,Home Office,Standard Class,Furniture,Bookcases,780.94,,0.0,8
+2024-02-25,East,TX,Consumer,Standard Class,Technology,Machines,1275.97,192.54,0.0,5
+2023-01-11,Central,FL,Corporate,Standard Class,Furniture,Furnishings,769.32,-8.18,0.1,3
+2024-05-07,South,WA,Consumer,Second Class,Furniture,Bookcases,933.66,134.58,0.15,9
+2023-05-31,South,MA,Consumer,Standard Class,Furniture,Tables,2473.49,435.04,0.1,8
+2023-07-18,East,TX,Consumer,First Class,Furniture,Chairs,263.84,22.29,0.3,3
+2023-07-19,South,GA,Consumer,Standard Class,Furniture,Furnishings,917.76,134.53,0.0,6
+2024-11-07,East,IL,Home Office,Standard Class,Furniture,Tables,1960.31,3.1,0.0,9
+2024-06-08,Central,GA,Home Office,First Class,Office Supplies,Art,278.51,33.11,0.1,9
+2023-09-15,South,TX,Home Office,First Class,Office Supplies,Art,58.94,23.96,0.05,2
+2023-08-13,South,GA,Home Office,Same Day,Technology,Accessories,1083.59,328.55,0.0,3
+2024-03-21,South,FL,Consumer,Standard Class,Office Supplies,Binders,41.18,15.87,0.1,1
+2023-01-13,West,TX,Corporate,Same Day,Office Supplies,Paper,47.16,24.43,0.0,1
+2024-04-02,South,IL,Corporate,First Class,Furniture,Furnishings,962.18,18.17,0.0,3
+2023-03-10,East,PA,Consumer,Standard Class,Furniture,Chairs,1649.39,175.12,0.0,10
+2024-02-01,South,GA,Consumer,Second Class,Office Supplies,Paper,367.3,152.22,0.0,9
+2023-06-29,West,MA,Corporate,First Class,Office Supplies,Storage,304.1,35.64,0.0,7
+2024-02-01,East,NC,Consumer,Second Class,Furniture,Furnishings,2262.24,460.06,0.05,9
+2023-12-18,East,PA,Corporate,First Class,Office Supplies,Storage,150.07,25.44,0.1,3
+2023-04-22,East,NY,Corporate,Same Day,Technology,Accessories,1361.58,119.31,0.1,7
+2023-02-21,East,FL,Consumer,Second Class,Furniture,Tables,192.21,32.15,0.0,1
+2023-04-13,East,FL,Home Office,First Class,Furniture,Furnishings,407.58,-80.58,0.1,4
+2023-03-24,Central,NY,Consumer,Standard Class,Office Supplies,Paper,284.23,74.34,0.2,8
+2024-03-10,South,NC,Home Office,First Class,Office Supplies,Paper,333.1,48.64,0.15,7
+2024-01-22,West,TX,Home Office,Second Class,Furniture,Bookcases,735.16,33.9,0.1,4
+2024-06-05,South,GA,Consumer,Same Day,Office Supplies,Paper,135.06,5.12,0.1,4
+2023-08-21,Central,,Consumer,Second Class,Technology,Accessories,3580.5,-188.89,0.15,9
+2024-06-15,Central,WA,Corporate,Standard Class,Technology,Copiers,424.88,52.69,0.0,2
+2024-04-17,South,GA,Home Office,First Class,Furniture,Bookcases,835.95,107.07,0.1,5
+2024-06-14,Central,CA,Corporate,Same Day,Furniture,Bookcases,776.94,77.92,0.1,4
+2023-08-30,East,CA,Consumer,Second Class,Technology,Phones,1483.62,69.15,0.0,4
+2024-05-24,East,WA,Corporate,First Class,Technology,Copiers,1381.02,355.55,0.05,7
+2024-12-08,East,NY,Home Office,First Class,Office Supplies,Paper,203.92,28.19,0.2,9
+2024-07-07,East,NC,Consumer,Standard Class,Furniture,Chairs,3437.18,308.82,0.0,10
+2023-07-15,Central,MA,Home Office,Same Day,Technology,Machines,2090.3,395.42,0.1,4
+2023-05-01,South,WA,Corporate,Second Class,Office Supplies,Storage,171.02,49.55,0.0,4
+2024-05-16,Central,NC,Consumer,First Class,Furniture,Furnishings,1225.91,383.49,0.0,6
+2024-11-04,Central,PA,Home Office,First Class,Technology,Machines,888.6,-224.25,0.3,6
+2023-08-01,West,IL,Corporate,Standard Class,Technology,Copiers,2406.68,865.05,0.0,4
+2023-08-04,Central,NC,Home Office,Standard Class,Technology,Machines,755.79,45.1,0.15,2
+2024-08-09,East,PA,Consumer,Standard Class,Office Supplies,Binders,90.43,-9.63,0.0,2
+2023-10-20,Central,CA,Consumer,Same Day,Office Supplies,Storage,110.17,,0.2,6
+2023-10-17,Central,WA,Home Office,Standard Class,Technology,Machines,15.1,5.87,0.0,4
+2024-05-01,Central,MA,Home Office,Same Day,Technology,Phones,937.13,143.38,0.0,3
+2023-01-15,East,NY,Corporate,Standard Class,Office Supplies,Paper,397.3,12.88,0.3,10
+2023-01-30,East,NC,Consumer,Second Class,Furniture,Furnishings,302.44,-31.81,0.1,2
+2024-01-17,South,NY,Corporate,Second Class,Furniture,Bookcases,1282.1,24.07,0.0,7
+2023-07-05,South,PA,Corporate,Same Day,Technology,Phones,1675.67,-47.28,0.15,7
+2024-10-27,Central,TX,Consumer,Second Class,Office Supplies,Storage,205.3,40.36,0.0,4
+2024-12-18,Central,PA,Consumer,Second Class,Office Supplies,Binders,257.98,7.98,0.1,10
+2024-07-12,West,WA,Corporate,Standard Class,Furniture,Furnishings,3209.33,689.76,0.0,9
+2024-12-20,West,WA,Consumer,Second Class,Office Supplies,Art,81.94,61.82,0.0,2
+2023-04-18,West,FL,Corporate,Same Day,Office Supplies,Art,83.16,-5.2,0.05,7
+2023-04-02,East,CA,Home Office,First Class,Office Supplies,Storage,146.81,21.13,0.15,6
+2023-04-30,Central,CA,Consumer,First Class,Technology,Accessories,245.17,-26.79,0.0,1
+2023-01-28,West,FL,Home Office,Second Class,Office Supplies,Paper,85.1,7.43,0.1,2
+2023-07-06,Central,FL,Home Office,First Class,Furniture,Tables,1250.5,214.59,0.0,4
+2024-12-16,South,WA,Home Office,First Class,Technology,Copiers,3614.93,468.32,0.0,9
+2024-01-09,Central,TX,Home Office,Standard Class,Technology,Phones,2680.43,320.17,0.0,4
+2024-01-22,Central,PA,Home Office,Second Class,Office Supplies,Labels,231.09,68.23,0.0,6
+2024-03-26,Central,FL,Corporate,First Class,Furniture,Furnishings,1265.53,,0.05,7
+2023-06-03,East,PA,Home Office,First Class,Furniture,Chairs,400.38,32.57,0.1,4
+2023-03-01,West,IL,Corporate,First Class,Office Supplies,Art,276.84,34.16,0.1,8
+2024-09-24,East,CA,Consumer,Second Class,Furniture,Tables,1721.24,316.35,0.0,9
+2023-03-25,South,NC,Home Office,Second Class,Office Supplies,Storage,198.34,22.53,0.0,5
+2024-03-02,East,NY,Home Office,Same Day,Furniture,Furnishings,613.61,178.9,0.0,5
+2023-04-14,West,NY,Corporate,Second Class,Office Supplies,Paper,392.88,69.5,0.0,9
+2023-12-30,West,FL,Corporate,Same Day,Furniture,Chairs,342.14,38.15,0.05,4
+2023-03-27,West,TX,Home Office,Second Class,Technology,Copiers,783.22,194.13,0.0,2
+2024-09-02,South,IL,Corporate,Same Day,Technology,Machines,678.43,130.9,0.15,3
+2024-02-02,West,TX,Corporate,Second Class,Office Supplies,Labels,28.89,-8.1,0.0,1
+2023-06-16,Central,IL,Home Office,Same Day,Technology,Machines,1697.84,56.44,0.0,4
+2024-10-24,Central,TX,Corporate,Standard Class,Technology,Machines,4659.07,693.17,0.0,8
+2024-01-22,East,CA,Consumer,Second Class,Technology,Accessories,3662.22,233.24,0.0,8
+2024-10-05,East,IL,Corporate,Second Class,Technology,Phones,2249.22,510.44,0.0,4
+2023-09-27,West,WA,Corporate,Second Class,Office Supplies,Storage,155.78,20.01,0.0,3
+2024-02-02,West,WA,Consumer,First Class,Technology,Phones,3301.14,575.11,0.2,10
+2024-08-19,West,NY,Corporate,Second Class,Office Supplies,Storage,182.66,26.0,0.0,5
+2024-09-09,East,CA,Corporate,Standard Class,Furniture,Chairs,1379.38,93.34,0.3,10
+2023-02-24,Central,FL,Corporate,First Class,Office Supplies,Binders,116.91,25.48,0.05,5
+2024-05-05,Central,NY,Corporate,First Class,Technology,Copiers,4940.54,-87.41,0.1,9
+2024-02-23,South,PA,Home Office,Same Day,Technology,Accessories,891.23,-65.84,0.0,2
+2023-05-28,West,TX,Corporate,Same Day,Office Supplies,Paper,148.85,-8.59,0.3,7
+2024-05-03,West,NC,Corporate,Standard Class,Office Supplies,Art,252.99,8.86,0.0,10
+2024-12-18,South,CA,Home Office,Standard Class,Office Supplies,Art,313.51,-45.3,0.3,10
+2024-06-06,East,MA,Home Office,Second Class,Furniture,Tables,2489.61,725.99,0.0,9
+2024-03-31,South,TX,Home Office,Same Day,Furniture,Furnishings,1592.35,-321.83,0.2,7
+2023-11-13,South,CA,Consumer,Same Day,Technology,Machines,153.33,36.1,0.0,1
+2024-01-08,Central,WA,Consumer,First Class,Technology,Machines,967.45,150.65,0.1,4
+2023-12-29,Central,MA,Corporate,First Class,Technology,Machines,1242.67,296.2,0.0,6
+2024-03-20,Central,IL,Home Office,First Class,Furniture,Tables,294.05,35.35,0.0,1
+2024-12-27,South,GA,Consumer,Standard Class,Office Supplies,Storage,69.91,6.44,0.3,5
+2024-01-24,South,MA,Consumer,Standard Class,Technology,Machines,763.93,33.92,0.05,5
+2024-01-19,South,GA,Home Office,Standard Class,Technology,Machines,1569.0,10.53,0.1,5
+2024-05-05,South,PA,Consumer,Standard Class,Furniture,Bookcases,518.74,72.29,0.05,2
+2023-01-06,West,TX,Corporate,Same Day,Technology,Accessories,1726.93,638.87,0.0,3
+2024-02-17,West,PA,Home Office,Same Day,Technology,Accessories,559.7,117.44,0.0,2
+2024-02-09,Central,NY,Consumer,Second Class,Furniture,Chairs,1183.44,287.91,0.05,5
+2024-02-21,South,CA,Corporate,Same Day,Technology,Accessories,4680.23,44.34,0.15,10
+2024-07-01,West,TX,Home Office,Second Class,Office Supplies,Art,53.36,22.44,0.1,1
+2024-10-04,West,MA,Corporate,Standard Class,Office Supplies,Labels,81.51,17.42,0.1,3
+2024-05-13,Central,NY,Home Office,Standard Class,Office Supplies,Art,258.2,67.66,0.0,6
+2024-04-13,South,CA,Home Office,Second Class,Technology,Accessories,1201.54,12.29,0.1,3
+2024-08-13,Central,FL,Corporate,Second Class,Furniture,Bookcases,276.69,-32.26,0.3,7
+2023-11-18,East,CA,Corporate,Same Day,Office Supplies,Binders,583.26,-35.02,0.1,10
+2024-11-06,South,IL,Corporate,Second Class,Technology,Phones,2149.03,154.4,0.0,6
+2024-10-27,West,FL,Consumer,Second Class,Technology,Machines,942.13,137.02,0.0,2
+2024-09-08,Central,PA,Home Office,First Class,Technology,Phones,139.96,15.67,0.0,1
+2023-11-29,East,NY,Consumer,Second Class,Technology,Copiers,295.58,-37.2,0.0,1
+2024-10-26,West,CA,Home Office,First Class,Office Supplies,Storage,28.22,19.66,0.2,1
+2024-11-27,South,PA,Consumer,First Class,Furniture,Tables,2755.29,254.44,0.0,10
+2024-02-23,Central,PA,Home Office,Second Class,Technology,Machines,1470.33,179.78,0.15,6
+2024-08-04,East,CA,Consumer,First Class,Furniture,Tables,292.68,-28.59,0.0,3
+2024-10-06,West,MA,Corporate,Same Day,Technology,Copiers,2600.46,-343.06,0.2,7
+2023-07-29,West,IL,Consumer,First Class,Technology,Copiers,1098.55,114.82,0.15,2
+2023-07-01,South,WA,Home Office,Same Day,Technology,Machines,2315.12,-2.89,0.2,10
+2024-04-28,South,CA,Home Office,First Class,Office Supplies,Labels,139.45,5.9,0.2,6
+2024-12-29,Central,IL,Consumer,Same Day,Technology,Accessories,363.31,-10.92,0.15,1
+2023-03-15,West,WA,Consumer,Standard Class,Office Supplies,Paper,282.74,58.82,0.1,8
+2024-06-09,West,NC,Home Office,First Class,Furniture,Furnishings,1624.22,-292.56,0.1,6
+2023-06-06,South,WA,Corporate,Standard Class,Furniture,Tables,1850.67,85.61,0.05,9
+2024-11-27,South,NY,Home Office,First Class,Technology,Machines,1828.74,204.04,0.1,6
+2023-10-01,East,NC,Consumer,Standard Class,Office Supplies,Storage,70.95,26.94,0.3,2
+2024-01-14,South,MA,Corporate,Same Day,Office Supplies,Paper,270.91,70.12,0.0,7
+2024-06-24,East,IL,Consumer,Second Class,Technology,Machines,221.49,-51.43,0.15,1
+2023-06-15,Central,PA,Corporate,Standard Class,Technology,Accessories,3107.19,745.23,0.1,9
+2024-08-06,West,FL,Consumer,Second Class,Office Supplies,Art,206.6,3.81,0.1,4
+2024-11-09,Central,CA,Home Office,Same Day,Furniture,Furnishings,2155.72,-59.08,0.0,9
+2024-05-12,West,PA,Home Office,First Class,Office Supplies,Storage,46.19,-14.62,0.0,3
+2023-07-03,South,TX,Corporate,Standard Class,Technology,Phones,2305.52,620.92,0.0,4
+2023-04-27,West,TX,Home Office,Same Day,Technology,Copiers,1864.31,253.06,0.05,6
+2024-10-12,Central,CA,Consumer,Standard Class,Office Supplies,Paper,180.97,20.81,0.0,10
+2023-04-20,Central,IL,Home Office,First Class,Technology,Phones,1703.8,364.01,0.0,5
+2024-09-08,Central,CA,Consumer,Same Day,Technology,Accessories,2437.19,109.85,0.1,10
+2024-11-24,South,TX,Corporate,Second Class,Furniture,Furnishings,738.3,130.06,0.0,3
+2024-10-31,South,FL,Consumer,Standard Class,Technology,Machines,1663.68,388.86,0.1,6
+2024-07-31,East,WA,Corporate,Second Class,Furniture,Chairs,663.62,60.71,0.0,4
+2024-07-02,South,WA,Corporate,Same Day,Technology,Copiers,3196.24,-206.19,0.2,10
+2024-04-28,West,GA,Home Office,Second Class,Technology,Copiers,3207.59,747.26,0.0,10
+2023-02-19,West,PA,Home Office,Standard Class,Technology,Copiers,2434.8,891.25,0.05,10
+2023-04-18,West,GA,Home Office,Standard Class,Office Supplies,Storage,413.85,94.61,0.0,8
+2024-12-22,East,NY,Corporate,First Class,Office Supplies,Labels,377.3,135.3,0.0,9
+2023-01-10,Central,TX,Corporate,Same Day,Technology,Accessories,833.64,159.8,0.1,2
+2023-12-16,East,PA,Consumer,First Class,Office Supplies,Art,138.77,6.5,0.15,4
+2024-06-24,East,CA,Corporate,First Class,Office Supplies,Art,292.02,91.07,0.0,7
+2023-08-13,South,FL,Corporate,Second Class,Furniture,Chairs,702.83,-30.19,0.05,5
+2024-05-01,West,NC,Consumer,First Class,Furniture,Chairs,694.91,154.91,0.0,4
+2023-02-22,Central,MA,Corporate,Standard Class,Furniture,Bookcases,506.92,-59.5,0.15,6
+2023-08-06,East,MA,Consumer,First Class,Technology,Machines,2507.73,-71.57,0.1,7
+2023-02-12,East,WA,Consumer,Second Class,Furniture,Furnishings,1753.59,-388.86,0.3,7
+2023-11-27,South,MA,Corporate,First Class,Technology,Machines,3311.85,776.73,0.0,8
+2024-07-20,East,TX,Consumer,Second Class,Office Supplies,Art,95.95,2.04,0.15,2
+2024-02-01,Central,IL,Home Office,First Class,Furniture,Furnishings,481.7,8.11,0.1,7
+2023-06-17,South,CA,Home Office,Second Class,Technology,Phones,847.87,200.06,0.0,3
+2023-10-03,South,GA,Home Office,Same Day,Office Supplies,Labels,45.36,12.67,0.15,1
+2023-04-15,South,PA,Consumer,First Class,Office Supplies,Binders,50.36,-22.05,0.15,1
+2023-08-30,West,TX,Consumer,First Class,Technology,Copiers,2746.34,1166.47,0.0,10
+2023-12-25,West,NY,Corporate,Standard Class,Furniture,Furnishings,1850.18,286.01,0.1,9
+2023-07-01,South,NY,Home Office,Standard Class,Furniture,Tables,151.06,13.8,0.0,2
+2023-09-03,Central,WA,Corporate,First Class,Furniture,Furnishings,1107.02,-216.46,0.15,8
+2024-02-08,West,PA,Corporate,Second Class,Technology,Machines,1165.43,184.3,0.1,5
+2024-04-09,West,IL,Consumer,First Class,Furniture,Chairs,821.47,87.48,0.0,6
+2023-01-17,Central,FL,Corporate,Standard Class,Office Supplies,Labels,131.07,29.65,0.0,5
+2023-09-20,South,PA,Corporate,First Class,Office Supplies,Storage,141.54,-1.75,0.1,3
+2024-07-09,Central,NC,Corporate,First Class,Technology,Phones,2250.65,-7.5,0.2,8
+2024-08-28,South,FL,Consumer,First Class,Furniture,Bookcases,309.3,6.52,0.1,1
+2023-06-09,East,PA,Consumer,Second Class,Furniture,Tables,1167.53,128.06,0.1,4
+2023-08-08,East,NY,Consumer,Standard Class,Office Supplies,Storage,257.48,61.63,0.0,6
+2023-08-03,Central,NY,Consumer,Same Day,Furniture,Chairs,307.98,-40.41,0.3,4
+2023-10-06,Central,IL,Corporate,Same Day,Furniture,Furnishings,595.44,71.25,0.0,3
+2023-03-18,South,IL,Corporate,Second Class,Furniture,Chairs,1100.09,353.51,0.0,4
+2024-02-17,East,MA,Corporate,Standard Class,Furniture,Tables,1377.13,-5.51,0.0,8
+2023-12-03,South,TX,Consumer,Second Class,Technology,Copiers,1682.34,177.69,0.05,8
+2024-06-27,West,GA,Home Office,Same Day,Furniture,Tables,1277.26,,0.0,6
+2024-05-24,Central,GA,Home Office,Same Day,Furniture,Furnishings,752.74,,0.1,6
+2023-06-09,East,NC,Home Office,First Class,Furniture,Chairs,557.22,-10.63,0.1,3
+2024-02-11,Central,NY,Corporate,Same Day,Furniture,Bookcases,402.34,89.73,0.0,2
+2023-04-10,East,IL,Consumer,First Class,Furniture,Bookcases,612.0,39.97,0.15,4
+2023-08-30,East,PA,Consumer,Second Class,Furniture,Chairs,753.08,170.01,0.0,3
+2023-10-08,South,WA,Corporate,First Class,Furniture,Furnishings,3639.11,418.55,0.0,10
+2024-12-26,South,WA,Corporate,Same Day,Furniture,Bookcases,2531.48,6.59,0.0,10
+2023-07-25,Central,NY,Home Office,Standard Class,Office Supplies,Art,93.94,4.27,0.0,2
+2023-07-20,West,GA,Consumer,Standard Class,Furniture,Chairs,1019.85,-56.27,0.05,6
+2023-10-21,Central,FL,Consumer,Standard Class,Office Supplies,Storage,38.81,9.91,0.0,1
+2023-02-05,Central,CA,Corporate,Standard Class,Office Supplies,Storage,230.8,28.37,0.2,8
+2023-03-01,Central,CA,Home Office,Same Day,Furniture,Chairs,573.14,63.87,0.0,4
+2023-09-03,South,NY,Home Office,Standard Class,Technology,Accessories,3465.72,,0.0,9
+2024-11-20,East,IL,Consumer,Same Day,Technology,Copiers,2243.57,239.39,0.1,5
+2024-09-30,Central,WA,Home Office,Second Class,Furniture,Chairs,2345.59,189.28,0.15,10
+2024-09-30,South,PA,Corporate,First Class,Technology,Phones,2466.0,-167.97,0.0,8
+2024-07-17,Central,IL,Corporate,Standard Class,Office Supplies,Art,85.16,14.96,0.0,3
+2023-12-14,South,NC,Home Office,Second Class,Technology,Machines,353.53,101.3,0.0,1
+2024-11-20,South,WA,Corporate,First Class,Technology,Copiers,741.09,-44.64,0.3,3
+2023-03-30,South,GA,Consumer,Second Class,Furniture,Furnishings,1824.84,222.3,0.2,7
+2024-04-24,East,NY,Home Office,Second Class,Technology,Copiers,2159.29,281.57,0.0,9
+2024-03-20,South,TX,Corporate,Second Class,Technology,Copiers,765.1,59.58,0.15,6
+2023-03-09,West,NC,Corporate,Same Day,Furniture,Bookcases,294.56,-4.94,0.0,4
+2023-11-27,South,FL,Corporate,Second Class,Office Supplies,Binders,281.78,44.22,0.2,6
+2024-02-09,South,FL,Corporate,Second Class,Furniture,Furnishings,176.3,18.57,0.1,2
+2023-05-23,Central,IL,Corporate,Standard Class,Office Supplies,Labels,367.02,73.77,0.0,7
+2024-03-13,South,PA,Consumer,First Class,Technology,Accessories,3941.78,338.35,0.05,7
+2023-10-03,West,TX,Home Office,First Class,Furniture,Tables,1960.71,53.48,0.1,8
+2024-08-01,West,CA,Consumer,Second Class,Office Supplies,Labels,65.62,20.05,0.05,2
+2024-05-22,West,TX,Corporate,First Class,Office Supplies,Paper,352.97,82.85,0.0,7
+2024-11-19,East,GA,Corporate,Second Class,Furniture,Furnishings,407.42,37.61,0.1,3
+2024-05-19,Central,NY,Consumer,Same Day,Technology,Accessories,3025.48,-38.69,0.05,10
+2023-06-05,West,PA,Home Office,First Class,Office Supplies,Binders,42.65,18.3,0.0,2
+2024-02-26,South,MA,Corporate,Standard Class,Office Supplies,Storage,35.46,-22.91,0.0,1
+2023-03-27,West,GA,Home Office,First Class,Office Supplies,Paper,243.14,-13.46,0.0,5
+2023-01-20,East,PA,Home Office,Same Day,Technology,Copiers,1835.89,95.81,0.0,5
+2024-12-06,South,CA,Consumer,Same Day,Technology,Phones,3137.1,413.41,0.0,10
+2024-11-10,East,GA,Corporate,Same Day,Technology,Copiers,2084.23,548.11,0.0,10
+2024-12-05,West,PA,Consumer,First Class,Office Supplies,Storage,208.15,39.91,0.1,4
+2023-05-29,South,IL,Consumer,Second Class,Office Supplies,Storage,190.06,74.66,0.0,10
+2023-07-02,East,CA,Home Office,Same Day,Technology,Machines,1737.24,-170.33,0.1,7
+2023-02-06,East,MA,Consumer,Second Class,Furniture,Chairs,1359.96,18.49,0.05,9
+2024-07-13,East,WA,Home Office,Same Day,Furniture,Bookcases,54.9,-13.77,0.15,1
+2024-11-05,Central,CA,Home Office,Standard Class,Technology,Copiers,938.53,-48.11,0.1,3
+2023-11-14,East,GA,Consumer,First Class,Technology,Accessories,700.63,105.46,0.05,6
+2023-11-04,West,MA,Home Office,First Class,Furniture,Bookcases,795.34,15.38,0.0,4
+2024-06-20,East,MA,Consumer,Same Day,Office Supplies,Storage,201.85,21.71,0.1,4
+2023-01-20,Central,NY,Corporate,First Class,Furniture,Furnishings,636.91,127.79,0.1,3
+2024-09-20,East,CA,Corporate,Same Day,Furniture,Chairs,557.62,0.3,0.0,4
+2023-06-28,East,IL,Home Office,Standard Class,Office Supplies,Art,138.87,22.83,0.05,9
+2024-04-10,Central,GA,Corporate,First Class,Office Supplies,Storage,282.2,57.84,0.1,8
+2024-08-10,West,IL,Corporate,First Class,Office Supplies,Storage,191.1,50.47,0.0,10
+2023-09-25,South,GA,Consumer,Second Class,Technology,Phones,1663.85,182.99,0.05,6
+2024-01-18,Central,FL,Corporate,Second Class,Office Supplies,Art,205.85,44.92,0.05,3
+2023-02-18,East,GA,Corporate,Standard Class,Furniture,Chairs,821.61,24.16,0.3,6
+2024-11-09,Central,PA,Corporate,Standard Class,Office Supplies,Art,16.55,40.47,0.0,1
+2024-02-06,West,MA,Home Office,Same Day,Furniture,Bookcases,1606.56,127.34,0.0,8
+2024-05-02,East,MA,Consumer,Standard Class,Technology,Phones,519.48,-26.06,0.3,2
+2024-05-20,East,CA,Corporate,First Class,Furniture,Chairs,1253.53,135.16,0.0,6
+2024-09-14,South,NC,Home Office,First Class,Technology,Phones,1309.34,256.88,0.0,6
+2023-08-09,West,IL,Consumer,Same Day,Technology,Accessories,6674.0,-287.79,0.0,9
+2023-08-02,Central,WA,Home Office,First Class,Office Supplies,Storage,63.64,-5.06,0.2,2
+2023-12-20,Central,WA,Corporate,First Class,Furniture,Chairs,165.29,-4.61,0.1,1
+2023-10-18,West,NY,Consumer,First Class,Technology,Phones,1287.98,428.17,0.0,6
+2023-09-06,South,NC,Consumer,Second Class,Furniture,Bookcases,2131.45,686.17,0.0,8
+2024-02-06,Central,TX,Consumer,First Class,Technology,Phones,2325.53,673.14,0.0,7
+2024-10-04,Central,CA,Corporate,Standard Class,Furniture,Chairs,1578.64,289.25,0.0,5
+2023-04-19,Central,TX,Home Office,Standard Class,Furniture,Tables,1267.41,45.43,0.1,10
+2024-08-28,Central,,Consumer,Standard Class,Technology,Machines,537.9,-28.52,0.15,2
+2024-01-04,Central,NY,Consumer,Same Day,Office Supplies,Labels,173.46,-4.37,0.0,5
+2023-07-15,South,NC,Home Office,Same Day,Office Supplies,Labels,234.88,80.54,0.0,9
+2023-03-27,West,PA,Corporate,First Class,Furniture,Chairs,1956.41,583.13,0.0,10
+2023-11-03,Central,FL,Home Office,Standard Class,Technology,Copiers,616.83,60.67,0.05,4
+2023-08-23,East,MA,Corporate,Same Day,Office Supplies,Labels,347.11,-30.91,0.1,8
+2024-03-19,South,NC,Consumer,Standard Class,Furniture,Bookcases,417.44,32.36,0.05,10
+2023-05-15,West,NY,Home Office,Same Day,Office Supplies,Binders,31.37,-4.3,0.1,1
+2024-06-29,South,PA,Consumer,Same Day,Furniture,Bookcases,1320.54,20.26,0.15,9
+2024-09-20,East,IL,Home Office,Standard Class,Office Supplies,Labels,25.67,17.58,0.1,1
+2024-02-18,Central,IL,Consumer,First Class,Office Supplies,Storage,276.56,12.87,0.0,8
+2023-03-27,Central,WA,Consumer,First Class,Office Supplies,Paper,36.29,6.3,0.0,4
+2023-04-26,West,FL,Home Office,Standard Class,Furniture,Tables,140.22,19.09,0.1,1
+2024-07-30,West,MA,Corporate,Second Class,Technology,Copiers,234.24,-26.56,0.3,1
+2024-05-24,West,NC,Consumer,Second Class,Office Supplies,Binders,418.55,99.47,0.05,10
+2024-02-28,East,WA,Corporate,Second Class,Furniture,Furnishings,2846.1,230.81,0.1,10
+2023-01-10,East,MA,Home Office,Second Class,Office Supplies,Art,308.89,61.8,0.0,4
+2023-08-03,East,PA,Corporate,Same Day,Technology,Phones,2234.88,637.64,0.0,5
+2024-01-18,East,MA,Consumer,Second Class,Technology,Phones,973.85,86.3,0.1,2
+2024-07-04,Central,FL,Consumer,Standard Class,Technology,Machines,2594.44,-334.58,0.15,6
+2024-03-30,Central,PA,Consumer,First Class,Furniture,Bookcases,718.98,62.38,0.0,8
+2023-08-02,West,IL,Corporate,Standard Class,Technology,Machines,1867.02,484.16,0.05,3
+2024-07-02,East,NY,Home Office,First Class,Office Supplies,Storage,103.66,16.07,0.2,3
+2023-08-12,Central,,Corporate,Second Class,Furniture,Chairs,1920.31,64.57,0.0,9
+2023-05-21,Central,CA,Consumer,Standard Class,Furniture,Tables,506.97,28.88,0.05,4
+2023-05-21,Central,NC,Home Office,First Class,Technology,Phones,4139.4,962.23,0.0,10
+2023-09-18,South,GA,Corporate,First Class,Technology,Copiers,5602.12,305.6,0.15,10
+2024-12-03,West,CA,Consumer,Second Class,Technology,Phones,1884.86,310.81,0.05,4
+2023-07-24,East,NY,Corporate,Second Class,Office Supplies,Art,183.88,48.32,0.0,6
+2024-11-16,West,WA,Home Office,Second Class,Furniture,Furnishings,578.28,3.17,0.0,3
+2024-04-25,South,PA,Corporate,Same Day,Office Supplies,Labels,273.15,16.44,0.05,7
+2024-12-06,South,MA,Consumer,First Class,Office Supplies,Binders,18.29,4.99,0.1,1
+2023-03-10,West,TX,Home Office,Same Day,Office Supplies,Binders,152.62,6.54,0.2,6
+2024-01-22,East,WA,Home Office,First Class,Furniture,Bookcases,548.83,55.03,0.1,2
+2024-10-15,South,MA,Home Office,Standard Class,Furniture,Tables,1529.89,232.65,0.0,7
+2023-11-26,South,PA,Home Office,Same Day,Office Supplies,Labels,226.75,14.65,0.1,9
+2023-11-19,South,MA,Corporate,Standard Class,Furniture,Tables,652.56,-2.79,0.05,10
+2023-08-01,East,TX,Consumer,Same Day,Technology,Phones,537.23,-6.49,0.2,4
+2024-10-17,East,NC,Corporate,Same Day,Technology,Accessories,810.03,135.37,0.05,2
+2023-04-22,West,TX,Corporate,Second Class,Furniture,Tables,1263.41,28.68,0.15,5
+2024-09-03,South,CA,Corporate,Same Day,Technology,Machines,290.57,10.74,0.05,2
+2024-03-08,Central,NC,Corporate,Same Day,Furniture,Bookcases,606.08,-58.39,0.0,3
+2024-03-27,West,FL,Consumer,Second Class,Technology,Phones,3295.28,1022.17,0.0,10
+2023-03-17,Central,PA,Consumer,First Class,Office Supplies,Paper,82.33,24.52,0.0,3
+2023-07-14,East,TX,Consumer,First Class,Office Supplies,Labels,319.78,24.58,0.1,8
+2024-10-20,South,NC,Corporate,Second Class,Technology,Accessories,1124.79,376.88,0.0,8
+2023-05-29,West,NC,Corporate,Same Day,Technology,Phones,1019.41,155.62,0.0,4
+2023-07-01,West,WA,Corporate,Second Class,Technology,Machines,1640.63,90.57,0.3,9
+2024-06-08,Central,TX,Consumer,Same Day,Technology,Copiers,2353.48,-21.63,0.0,4
+2024-05-30,South,FL,Corporate,Standard Class,Furniture,Chairs,761.08,-72.52,0.2,9
+2023-12-07,Central,NC,Home Office,Second Class,Furniture,Bookcases,840.7,29.07,0.0,10
+2023-05-13,East,MA,Consumer,Standard Class,Office Supplies,Storage,267.08,-5.39,0.3,6
+2024-09-30,East,WA,Home Office,First Class,Office Supplies,Paper,21.18,21.49,0.0,1
+2024-04-21,South,NY,Corporate,First Class,Technology,Machines,1193.78,85.76,0.1,4
+2024-05-02,West,FL,Consumer,Same Day,Office Supplies,Paper,293.47,12.68,0.05,5
+2024-07-24,Central,NC,Corporate,Standard Class,Technology,Phones,3370.88,-132.87,0.0,8
+2024-06-24,Central,WA,Corporate,Second Class,Technology,Copiers,261.54,113.67,0.1,1
+2024-11-13,East,WA,Corporate,First Class,Technology,Machines,3077.97,101.59,0.05,6
+2024-04-12,Central,CA,Home Office,First Class,Furniture,Chairs,314.55,-12.8,0.15,3
+2024-03-19,South,PA,Home Office,Second Class,Technology,Phones,249.96,-15.32,0.1,1
+2023-11-04,West,NC,Home Office,First Class,Furniture,Chairs,2731.25,471.07,0.0,7
+2023-01-02,South,MA,Consumer,First Class,Technology,Copiers,303.39,-46.48,0.15,1
+2024-02-14,South,PA,Home Office,First Class,Office Supplies,Binders,195.51,5.76,0.1,4
+2023-08-20,West,FL,Home Office,Second Class,Technology,Phones,2557.37,269.85,0.15,6
+2023-07-11,East,NC,Corporate,Same Day,Technology,Copiers,57.91,0.17,0.1,3
+2024-08-16,South,,Home Office,Same Day,Furniture,Tables,1106.42,-121.02,0.1,7
+2024-10-30,East,NY,Corporate,Standard Class,Office Supplies,Art,158.85,38.28,0.15,6
+2023-07-30,South,GA,Corporate,First Class,Furniture,Chairs,577.08,-6.95,0.2,5
+2023-10-18,Central,CA,Consumer,Standard Class,Technology,Accessories,1602.62,266.43,0.15,7
+2023-08-02,Central,WA,Consumer,Second Class,Furniture,Bookcases,784.72,-82.09,0.2,6
+2023-04-16,South,TX,Corporate,Second Class,Technology,Copiers,4588.1,1538.94,0.0,9
+2024-04-01,West,,Corporate,Second Class,Office Supplies,Labels,236.29,33.6,0.15,7
+2023-07-06,Central,MA,Consumer,First Class,Furniture,Furnishings,222.06,-14.52,0.1,2
+2023-02-24,East,,Consumer,Same Day,Furniture,Bookcases,905.03,-108.93,0.2,8
+2024-08-19,East,WA,Consumer,Same Day,Furniture,Chairs,1324.17,433.85,0.0,6
+2024-12-22,West,GA,Consumer,First Class,Technology,Phones,188.76,45.7,0.15,1
+2023-03-02,South,GA,Home Office,First Class,Technology,Accessories,2275.83,75.29,0.15,7
+2024-01-10,Central,WA,Consumer,Second Class,Furniture,Furnishings,474.43,,0.0,2
+2023-06-08,South,WA,Corporate,Standard Class,Technology,Copiers,534.84,154.0,0.0,3
+2023-03-29,West,IL,Consumer,Same Day,Office Supplies,Binders,122.38,0.38,0.05,5
+2023-08-04,South,NY,Home Office,Same Day,Office Supplies,Storage,31.37,0.73,0.0,1
+2023-07-25,East,NY,Corporate,First Class,Technology,Phones,1269.75,19.62,0.3,6
+2024-05-21,West,NY,Consumer,First Class,Office Supplies,Art,41.29,26.81,0.05,1
+2023-08-27,South,WA,Consumer,Same Day,Office Supplies,Storage,41.7,-10.52,0.1,1
+2024-11-06,South,NC,Corporate,Standard Class,Office Supplies,Labels,92.99,24.14,0.05,8
+2024-09-06,Central,GA,Corporate,Second Class,Office Supplies,Labels,166.1,-6.83,0.2,5
+2024-01-10,West,TX,Corporate,Same Day,Furniture,Furnishings,209.36,21.12,0.0,1
+2024-09-13,West,PA,Home Office,First Class,Office Supplies,Paper,54.15,-1.15,0.3,3
+2024-11-08,South,GA,Consumer,Standard Class,Office Supplies,Storage,42.97,-2.56,0.0,2
+2024-02-13,East,IL,Corporate,Same Day,Office Supplies,Paper,142.8,9.07,0.0,6
+2024-12-22,East,GA,Consumer,Standard Class,Office Supplies,Storage,93.31,24.56,0.1,3
+2024-03-22,West,CA,Consumer,Standard Class,Technology,Accessories,2462.29,603.4,0.0,8
+2023-10-12,East,TX,Home Office,Same Day,Office Supplies,Storage,111.74,51.05,0.0,5
+2024-01-25,West,FL,Corporate,Same Day,Technology,Accessories,1142.05,196.69,0.05,3
+2024-01-03,West,NY,Corporate,Same Day,Furniture,Bookcases,856.92,160.56,0.05,3
+2023-04-15,West,NY,Home Office,Standard Class,Technology,Accessories,1175.75,246.86,0.2,3
+2024-01-29,West,PA,Home Office,Second Class,Office Supplies,Storage,120.33,47.16,0.0,3
+2024-11-04,South,MA,Consumer,Same Day,Technology,Accessories,1957.25,17.35,0.15,7
+2024-03-31,South,CA,Consumer,Same Day,Technology,Accessories,880.13,19.37,0.15,3
+2024-12-12,West,TX,Corporate,Second Class,Office Supplies,Labels,354.63,22.78,0.3,10
+2024-09-28,South,CA,Consumer,Same Day,Office Supplies,Storage,105.77,-9.47,0.3,5
+2024-08-25,Central,TX,Corporate,Second Class,Furniture,Bookcases,1812.04,160.91,0.2,9
+2024-10-09,West,FL,Corporate,Standard Class,Technology,Phones,3144.74,600.65,0.0,8
+2023-01-29,South,NY,Corporate,Second Class,Furniture,Furnishings,1108.38,,0.2,6
+2024-07-24,West,WA,Consumer,Same Day,Office Supplies,Storage,459.09,43.98,0.1,9
+2023-10-27,South,WA,Home Office,Same Day,Technology,Machines,1349.41,292.01,0.1,3
+2023-04-06,South,IL,Consumer,Same Day,Office Supplies,Storage,58.89,19.74,0.05,5
+2024-05-01,West,MA,Consumer,Second Class,Technology,Accessories,403.64,37.98,0.0,2
+2023-02-04,West,WA,Consumer,First Class,Furniture,Chairs,399.51,26.37,0.0,3
+2023-11-01,West,NC,Corporate,Same Day,Office Supplies,Paper,39.43,29.95,0.05,1
+2023-05-07,Central,IL,Corporate,First Class,Office Supplies,Labels,221.2,20.46,0.05,6
+2024-06-13,South,NC,Corporate,Standard Class,Technology,Copiers,3413.56,129.79,0.15,7
+2024-07-02,West,IL,Consumer,First Class,Furniture,Tables,431.32,113.86,0.0,2
+2023-04-22,West,PA,Consumer,Standard Class,Furniture,Chairs,1419.96,79.84,0.0,8
+2023-02-15,East,FL,Home Office,Second Class,Furniture,Tables,1370.95,357.07,0.0,8
+2023-09-08,East,NY,Home Office,Same Day,Technology,Phones,275.45,22.08,0.2,1
+2024-09-06,Central,CA,Home Office,Standard Class,Furniture,Furnishings,1702.89,-193.67,0.15,8
+2023-06-03,South,NC,Home Office,First Class,Furniture,Chairs,297.66,27.03,0.1,1
+2024-07-23,Central,CA,Consumer,First Class,Furniture,Bookcases,941.42,305.84,0.0,7
+2023-11-06,East,GA,Consumer,First Class,Technology,Copiers,5049.07,937.02,0.0,9
+2023-12-07,Central,FL,Home Office,Same Day,Office Supplies,Paper,438.02,54.18,0.0,7
+2023-08-17,South,WA,Corporate,Standard Class,Technology,Machines,428.05,23.33,0.1,8
+2023-04-22,West,WA,Home Office,Standard Class,Technology,Accessories,1491.67,335.38,0.05,3
+2023-01-06,West,GA,Consumer,Second Class,Technology,Copiers,3022.9,137.43,0.05,9
+2024-07-25,West,FL,Consumer,Same Day,Furniture,Chairs,203.78,,0.0,1
+2024-05-23,South,GA,Home Office,Second Class,Office Supplies,Labels,650.68,287.74,0.0,10
+2024-05-25,South,TX,Home Office,First Class,Furniture,Bookcases,903.93,-78.13,0.3,6
+2024-12-11,West,IL,Consumer,First Class,Technology,Copiers,781.55,38.9,0.0,2
+2024-01-06,South,NY,Corporate,Standard Class,Furniture,Tables,885.81,76.19,0.0,7
+2023-03-28,East,PA,Corporate,Second Class,Office Supplies,Storage,124.65,19.56,0.1,3
+2023-08-16,South,NC,Consumer,Standard Class,Office Supplies,Storage,32.48,25.0,0.0,1
+2024-03-30,South,MA,Consumer,Second Class,Office Supplies,Art,420.34,70.13,0.0,10
+2024-08-20,East,CA,Consumer,Same Day,Furniture,Tables,1284.39,48.48,0.0,6
+2024-05-10,East,IL,Corporate,Second Class,Technology,Accessories,1536.54,568.31,0.1,5
+2024-12-24,Central,PA,Home Office,Standard Class,Furniture,Chairs,866.01,56.13,0.0,7
+2023-03-14,South,MA,Consumer,First Class,Office Supplies,Art,369.32,-14.94,0.15,6
+2024-11-11,East,MA,Consumer,Standard Class,Technology,Machines,843.48,166.73,0.0,2
+2023-08-30,West,GA,Consumer,Second Class,Office Supplies,Paper,37.47,-40.21,0.0,1
+2023-08-28,East,NC,Corporate,First Class,Office Supplies,Binders,114.02,3.8,0.0,3
+2023-05-21,South,MA,Consumer,Same Day,Furniture,Tables,1097.73,348.57,0.0,4
+2023-12-09,Central,GA,Corporate,Standard Class,Technology,Copiers,249.72,37.05,0.05,3
+2023-10-20,Central,IL,Home Office,Second Class,Technology,Phones,2385.55,239.36,0.05,10
+2023-12-26,East,NC,Home Office,Same Day,Office Supplies,Paper,42.24,20.42,0.3,3
+2023-03-11,West,MA,Corporate,Standard Class,Technology,Machines,315.26,18.35,0.2,1
+2023-02-08,East,FL,Consumer,Standard Class,Office Supplies,Storage,50.24,16.55,0.15,2
+2024-04-17,West,FL,Corporate,Second Class,Furniture,Bookcases,329.95,28.53,0.15,2
+2023-08-06,South,IL,Home Office,First Class,Furniture,Tables,290.63,,0.0,2
+2023-05-23,South,MA,Corporate,Same Day,Technology,Phones,1059.92,-154.26,0.0,4
+2024-03-19,South,NC,Corporate,Standard Class,Technology,Phones,1308.58,143.04,0.0,3
+2024-07-14,East,PA,Consumer,Same Day,Technology,Phones,688.68,-132.56,0.3,3
+2023-06-06,East,IL,Home Office,Same Day,Furniture,Furnishings,338.31,87.77,0.0,2
+2023-05-21,West,CA,Corporate,Standard Class,Technology,Machines,506.23,7.39,0.1,4
+2023-05-28,South,WA,Consumer,Same Day,Office Supplies,Art,28.78,19.33,0.0,1
+2024-07-01,Central,GA,Home Office,First Class,Furniture,Bookcases,667.5,-5.83,0.1,3
+2023-05-04,Central,MA,Home Office,First Class,Technology,Copiers,2698.33,63.43,0.05,9
+2023-07-05,Central,PA,Home Office,Second Class,Technology,Accessories,296.72,29.28,0.15,5
+2023-02-02,Central,CA,Consumer,Standard Class,Office Supplies,Paper,93.63,5.15,0.15,4
+2023-01-31,East,WA,Home Office,Second Class,Furniture,Bookcases,250.87,-21.07,0.05,1
+2023-12-07,Central,NY,Consumer,First Class,Office Supplies,Labels,52.54,-7.25,0.05,1
+2023-12-31,South,WA,Home Office,Second Class,Furniture,Furnishings,320.87,-5.07,0.15,2
+2023-10-21,West,PA,Home Office,Second Class,Furniture,Furnishings,715.99,15.16,0.0,3
+2023-09-28,South,TX,Consumer,Second Class,Furniture,Tables,1545.1,309.28,0.0,6
+2024-03-28,East,IL,Home Office,Second Class,Furniture,Bookcases,555.04,76.13,0.1,4
+2024-11-30,Central,FL,Consumer,First Class,Office Supplies,Art,48.28,-7.23,0.1,1
+2024-12-13,Central,MA,Corporate,Second Class,Furniture,Tables,461.99,83.7,0.0,2
+2024-06-03,East,NC,Home Office,Same Day,Office Supplies,Labels,239.13,39.41,0.2,5
+2023-02-05,West,NY,Consumer,Same Day,Office Supplies,Art,401.1,117.58,0.0,7
+2024-03-17,South,NY,Home Office,First Class,Technology,Machines,2495.7,367.27,0.0,7
+2023-06-07,East,FL,Corporate,Standard Class,Technology,Phones,1899.45,182.1,0.0,3
+2024-12-18,South,GA,Consumer,Same Day,Technology,Machines,1606.38,363.93,0.1,4
+2024-03-27,Central,CA,Corporate,Second Class,Technology,Machines,207.8,57.85,0.0,1
+2024-08-14,East,TX,Consumer,Same Day,Furniture,Chairs,821.41,-25.45,0.0,5
+2023-08-08,West,TX,Home Office,Second Class,Office Supplies,Art,119.54,20.88,0.15,7
+2024-02-09,South,WA,Corporate,First Class,Technology,Machines,1437.14,-49.0,0.1,5
+2023-02-27,South,WA,Corporate,Same Day,Furniture,Bookcases,356.92,-28.46,0.1,2
+2023-08-08,East,NC,Corporate,First Class,Office Supplies,Binders,275.97,46.65,0.05,5
+2023-11-12,East,NY,Consumer,Second Class,Office Supplies,Binders,88.63,52.78,0.0,8
+2024-04-18,South,PA,Consumer,Second Class,Furniture,Chairs,745.39,55.3,0.0,3
+2024-02-09,West,MA,Consumer,Standard Class,Office Supplies,Binders,413.28,60.44,0.1,10
+2023-10-13,South,MA,Corporate,First Class,Technology,Copiers,1128.15,41.75,0.0,4
+2023-07-02,East,WA,Home Office,Same Day,Office Supplies,Binders,232.85,77.98,0.0,4
+2024-05-02,Central,TX,Corporate,First Class,Technology,Machines,1764.35,506.52,0.0,5
+2023-08-04,Central,FL,Home Office,First Class,Technology,Copiers,170.4,13.95,0.15,1
+2023-10-06,Central,CA,Corporate,Standard Class,Furniture,Chairs,523.55,,0.2,5
+2023-10-02,South,WA,Consumer,Second Class,Furniture,Tables,423.03,-130.0,0.3,2
+2024-03-09,West,WA,Consumer,Same Day,Furniture,Chairs,619.91,-19.89,0.2,4
+2024-06-01,Central,MA,Consumer,First Class,Technology,Phones,940.94,210.49,0.0,3
+2024-10-12,West,PA,Corporate,First Class,Furniture,Bookcases,2018.67,195.12,0.1,7
+2024-12-19,West,GA,Consumer,Second Class,Furniture,Bookcases,165.52,27.26,0.0,1
+2024-04-13,South,IL,Consumer,First Class,Furniture,Chairs,435.32,52.53,0.15,4
+2024-11-07,South,WA,Consumer,Standard Class,Technology,Accessories,315.14,67.2,0.0,1
+2024-04-11,East,WA,Consumer,Same Day,Furniture,Bookcases,211.93,21.61,0.3,2
+2024-04-03,West,GA,Consumer,First Class,Furniture,Bookcases,1372.55,145.37,0.0,9
+2023-03-20,South,WA,Corporate,Same Day,Furniture,Bookcases,1152.45,109.48,0.0,7
+2023-10-27,East,MA,Consumer,Standard Class,Office Supplies,Binders,80.86,12.58,0.05,3
+2023-01-08,West,GA,Corporate,Second Class,Office Supplies,Binders,384.03,39.6,0.0,8
+2023-10-12,Central,NY,Corporate,First Class,Furniture,Bookcases,2802.32,777.71,0.0,8
+2024-05-10,East,FL,Consumer,Same Day,Technology,Machines,2453.65,55.41,0.0,7
+2023-08-26,Central,MA,Corporate,First Class,Office Supplies,Storage,217.64,50.33,0.0,5
+2024-05-20,South,MA,Home Office,Second Class,Office Supplies,Storage,101.75,6.23,0.0,5
+2024-11-04,West,FL,Consumer,Standard Class,Office Supplies,Art,188.82,-8.88,0.2,5
+2023-04-16,East,CA,Consumer,First Class,Furniture,Furnishings,2778.59,398.28,0.0,10
+2023-11-26,East,PA,Corporate,Standard Class,Office Supplies,Storage,387.88,146.62,0.0,9
+2023-01-08,West,CA,Corporate,First Class,Technology,Accessories,4815.05,837.98,0.05,9
+2023-05-18,Central,GA,Home Office,Standard Class,Office Supplies,Paper,288.0,84.77,0.0,6
+2024-09-21,West,MA,Home Office,Same Day,Office Supplies,Binders,264.39,36.23,0.15,9
+2024-07-21,Central,IL,Corporate,Standard Class,Office Supplies,Storage,79.55,33.22,0.0,10
+2023-09-17,South,WA,Home Office,Standard Class,Furniture,Bookcases,253.56,-11.77,0.2,3
+2024-02-02,West,NY,Consumer,Same Day,Furniture,Tables,1032.37,124.8,0.0,8
+2023-08-13,South,CA,Consumer,Standard Class,Office Supplies,Binders,245.35,28.94,0.0,4
+2024-01-29,Central,MA,Home Office,Standard Class,Technology,Copiers,1693.5,196.48,0.1,6
+2024-02-24,East,PA,Home Office,Second Class,Office Supplies,Paper,204.57,35.68,0.0,5
+2023-03-15,East,NY,Consumer,Same Day,Technology,Copiers,1535.91,-46.66,0.0,6
+2024-08-23,East,WA,Corporate,First Class,Office Supplies,Art,256.38,39.67,0.0,9
+2024-03-16,East,NC,Consumer,Same Day,Technology,Accessories,494.05,-47.75,0.0,2
+2024-05-31,East,FL,Home Office,Standard Class,Office Supplies,Storage,329.6,54.72,0.1,7
+2024-10-19,Central,NC,Home Office,Standard Class,Office Supplies,Storage,313.34,92.39,0.0,9
+2024-12-15,East,IL,Corporate,Standard Class,Technology,Copiers,272.62,15.62,0.0,1
+2024-11-07,East,IL,Corporate,Second Class,Furniture,Bookcases,958.42,-5.32,0.1,6
+2023-07-25,Central,IL,Consumer,Standard Class,Furniture,Bookcases,218.58,-14.16,0.1,1
+2023-03-29,Central,CA,Consumer,Same Day,Furniture,Bookcases,1004.28,24.69,0.05,4
+2023-09-25,Central,WA,Consumer,Second Class,Technology,Copiers,1158.95,205.18,0.2,6
+2023-05-09,South,NY,Corporate,Second Class,Office Supplies,Binders,348.32,123.54,0.0,5
+2024-06-02,West,,Consumer,Same Day,Office Supplies,Paper,292.69,42.68,0.0,5
+2024-08-05,South,FL,Consumer,First Class,Technology,Machines,1449.12,479.09,0.0,8
+2023-04-19,South,PA,Home Office,Standard Class,Furniture,Chairs,1294.25,257.65,0.1,8
+2024-12-02,South,FL,Consumer,First Class,Technology,Accessories,824.41,-3.03,0.3,3
+2024-08-28,West,MA,Consumer,First Class,Technology,Accessories,3092.58,-407.85,0.2,8
+2024-02-25,Central,IL,Corporate,Second Class,Office Supplies,Paper,178.17,23.75,0.2,5
+2023-03-25,West,CA,Consumer,Second Class,Furniture,Chairs,1732.25,-129.45,0.2,8
+2024-03-09,Central,GA,Consumer,Second Class,Office Supplies,Labels,80.69,-3.17,0.2,3
+2024-05-03,South,PA,Home Office,Second Class,Technology,Phones,560.14,,0.0,2
+2023-05-26,West,TX,Home Office,First Class,Furniture,Furnishings,1409.3,-95.02,0.15,7
+2023-02-20,East,TX,Corporate,Standard Class,Technology,Accessories,928.15,-10.93,0.1,3
+2024-03-11,East,MA,Home Office,Second Class,Furniture,Chairs,72.71,-31.78,0.3,1
+2023-01-29,South,CA,Home Office,Same Day,Office Supplies,Paper,380.58,81.18,0.0,10
+2024-12-19,West,TX,Home Office,Second Class,Furniture,Tables,1313.39,500.2,0.0,10
+2023-11-21,South,NC,Corporate,First Class,Technology,Accessories,2932.99,714.03,0.05,8
+2023-07-15,West,FL,Home Office,Standard Class,Technology,Accessories,150.91,17.13,0.05,1
+2024-09-19,South,TX,Corporate,Same Day,Furniture,Tables,471.85,98.66,0.0,7
+2023-05-10,Central,WA,Corporate,Standard Class,Office Supplies,Binders,186.06,31.21,0.0,7
+2024-10-01,East,GA,Corporate,Second Class,Technology,Machines,2904.41,1018.48,0.0,9
+2023-09-20,Central,GA,Corporate,Standard Class,Office Supplies,Paper,294.71,83.56,0.0,6
+2023-01-25,West,WA,Corporate,Same Day,Technology,Phones,936.82,94.98,0.05,2
+2023-06-27,East,CA,Consumer,Standard Class,Technology,Machines,1556.28,178.73,0.05,6
+2023-12-20,East,GA,Corporate,Same Day,Furniture,Chairs,296.84,19.32,0.15,1
+2023-08-11,West,NY,Corporate,Same Day,Office Supplies,Labels,352.96,63.31,0.0,9
+2023-03-16,Central,NY,Consumer,Same Day,Office Supplies,Paper,142.36,5.75,0.1,3
+2023-08-16,Central,PA,Consumer,Second Class,Technology,Accessories,5450.53,1353.94,0.0,10
+2023-05-20,East,NC,Home Office,Same Day,Office Supplies,Binders,387.82,55.82,0.0,7
+2023-09-11,West,NC,Corporate,Second Class,Office Supplies,Art,84.48,9.88,0.1,4
+2023-11-17,South,WA,Home Office,Second Class,Office Supplies,Binders,145.96,35.47,0.05,3
+2023-06-22,South,MA,Consumer,Same Day,Technology,Accessories,1480.21,629.78,0.1,8
+2024-09-24,East,CA,Home Office,First Class,Technology,Accessories,316.61,39.97,0.15,2
+2024-06-23,East,IL,Home Office,Second Class,Technology,Accessories,1234.93,230.19,0.0,4
+2024-11-02,South,NC,Consumer,Second Class,Technology,Accessories,1428.08,590.85,0.1,6
+2024-09-27,Central,FL,Corporate,Second Class,Office Supplies,Paper,68.73,19.63,0.2,3
+2024-10-12,West,GA,Corporate,Standard Class,Furniture,Tables,349.96,-33.58,0.0,2
+2023-08-08,East,CA,Home Office,First Class,Office Supplies,Labels,427.74,46.21,0.1,8
+2023-12-29,East,NC,Home Office,Standard Class,Furniture,Bookcases,541.93,74.14,0.05,5
+2023-04-13,East,NC,Consumer,First Class,Furniture,Bookcases,776.33,42.58,0.05,2
+2023-10-25,West,NY,Home Office,Second Class,Technology,Copiers,3047.88,873.23,0.1,5
+2024-01-19,West,MA,Corporate,First Class,Furniture,Chairs,315.62,-19.13,0.15,2
+2023-12-19,West,GA,Corporate,Same Day,Office Supplies,Binders,276.22,72.99,0.0,5
+2024-06-21,East,NC,Corporate,First Class,Furniture,Tables,931.57,-174.77,0.2,10
+2024-11-26,Central,,Consumer,Standard Class,Office Supplies,Labels,100.31,16.73,0.0,2
+2023-11-23,South,IL,Consumer,Standard Class,Technology,Copiers,1266.41,298.35,0.1,3
+2024-05-28,East,FL,Consumer,Standard Class,Technology,Phones,2007.74,829.89,0.0,9
+2023-07-31,South,,Consumer,Second Class,Office Supplies,Binders,109.33,35.06,0.05,2
+2023-01-20,West,MA,Corporate,Standard Class,Technology,Phones,209.16,14.54,0.15,1
+2024-12-14,South,GA,Consumer,Standard Class,Office Supplies,Storage,108.64,51.97,0.0,3
+2024-04-26,West,NC,Consumer,Same Day,Furniture,Chairs,1007.41,129.12,0.1,10
+2024-12-20,Central,NY,Home Office,First Class,Furniture,Chairs,1759.34,-156.84,0.05,8
+2023-10-08,East,PA,Corporate,Standard Class,Furniture,Tables,2152.58,267.6,0.0,10
+2024-01-02,West,NY,Consumer,Standard Class,Technology,Copiers,259.76,20.45,0.05,1
+2023-03-13,Central,CA,Home Office,First Class,Technology,Accessories,1521.17,165.66,0.15,5
+2023-01-21,West,NY,Corporate,First Class,Furniture,Tables,52.19,,0.3,1
+2023-07-15,East,GA,Consumer,Standard Class,Technology,Accessories,1446.94,468.44,0.0,5
+2023-01-06,South,WA,Home Office,Standard Class,Office Supplies,Binders,143.96,32.43,0.1,4
+2024-03-24,East,NY,Consumer,Standard Class,Technology,Phones,1629.68,-48.18,0.3,8
+2023-11-02,West,IL,Consumer,Second Class,Furniture,Tables,1631.75,122.81,0.0,4
+2024-10-30,South,TX,Corporate,Same Day,Furniture,Furnishings,969.69,161.02,0.1,7
+2023-11-18,West,NC,Corporate,Standard Class,Office Supplies,Binders,39.83,9.25,0.0,1
+2024-10-03,Central,FL,Home Office,Standard Class,Technology,Copiers,2908.2,429.9,0.2,10
+2023-08-30,Central,PA,Consumer,Second Class,Office Supplies,Paper,308.53,72.84,0.05,9
+2024-10-23,East,CA,Consumer,Standard Class,Furniture,Tables,994.46,270.43,0.1,4
+2023-04-09,Central,PA,Home Office,Second Class,Office Supplies,Paper,19.18,-10.0,0.2,3
+2023-04-04,West,TX,Consumer,Same Day,Furniture,Tables,115.79,-26.84,0.3,2
+2023-08-09,West,TX,Home Office,Standard Class,Furniture,Furnishings,422.82,54.23,0.0,2
+2023-04-22,West,NC,Consumer,First Class,Furniture,Chairs,1520.29,122.12,0.0,6
+2023-03-30,Central,MA,Corporate,Standard Class,Technology,Phones,3069.17,387.57,0.1,7
+2023-10-14,West,PA,Corporate,Standard Class,Technology,Accessories,734.49,146.32,0.0,2
+2024-12-08,West,TX,Consumer,First Class,Office Supplies,Storage,71.63,14.08,0.0,3
+2023-04-18,East,TX,Corporate,Same Day,Office Supplies,Paper,338.9,31.41,0.0,9
+2024-12-08,Central,NY,Corporate,First Class,Technology,Machines,3654.65,,0.0,6
+2023-09-26,East,NY,Home Office,Same Day,Furniture,Bookcases,661.16,149.93,0.1,5
+2024-04-13,South,CA,Consumer,Same Day,Technology,Accessories,1962.24,399.91,0.0,4
+2024-03-16,South,MA,Consumer,First Class,Furniture,Chairs,174.02,8.19,0.15,1
+2023-02-11,East,FL,Corporate,Same Day,Furniture,Bookcases,1381.79,-133.28,0.15,6
+2024-05-30,Central,TX,Home Office,Same Day,Office Supplies,Storage,321.91,64.25,0.1,8
+2024-02-11,Central,PA,Home Office,First Class,Furniture,Chairs,567.65,85.46,0.0,5
+2023-06-22,Central,CA,Consumer,First Class,Technology,Machines,446.06,227.55,0.0,2
+2023-08-06,Central,NY,Home Office,First Class,Office Supplies,Paper,470.91,,0.05,9
+2023-08-09,South,FL,Corporate,Standard Class,Furniture,Chairs,1516.49,154.24,0.0,8
+2023-12-27,West,GA,Consumer,Standard Class,Furniture,Tables,1182.72,-79.27,0.0,4
+2024-12-22,South,WA,Corporate,Second Class,Technology,Copiers,1782.59,-75.09,0.1,10
+2024-03-24,West,CA,Consumer,First Class,Technology,Phones,225.63,54.74,0.0,2
+2024-10-15,East,WA,Corporate,First Class,Furniture,Chairs,693.33,177.8,0.0,3
+2024-03-15,Central,FL,Home Office,Standard Class,Furniture,Furnishings,249.05,-4.91,0.05,1
+2023-03-28,Central,CA,Home Office,Second Class,Furniture,Bookcases,33.72,-15.43,0.05,1
+2023-08-17,West,FL,Corporate,Second Class,Office Supplies,Art,92.72,37.44,0.15,9
+2024-09-13,Central,MA,Home Office,Same Day,Furniture,Furnishings,1290.3,382.28,0.0,5
+2023-10-15,West,MA,Home Office,Standard Class,Furniture,Tables,1153.31,179.41,0.05,5
+2024-10-21,South,NC,Home Office,Second Class,Furniture,Bookcases,1773.39,-289.34,0.2,6
+2024-01-16,East,GA,Consumer,Same Day,Office Supplies,Art,225.85,43.91,0.0,6
+2023-07-05,East,FL,Home Office,Second Class,Office Supplies,Binders,190.17,31.09,0.0,7
+2023-09-28,South,PA,Corporate,Standard Class,Technology,Copiers,2277.43,-295.22,0.1,7
+2024-05-10,West,GA,Consumer,Same Day,Furniture,Chairs,1718.72,94.56,0.0,7
+2023-09-02,South,CA,Home Office,Same Day,Technology,Accessories,1961.17,265.21,0.05,6
+2023-09-14,South,WA,Consumer,Standard Class,Technology,Accessories,1425.83,698.26,0.0,5
+2023-05-19,South,CA,Consumer,Second Class,Technology,Accessories,760.57,162.17,0.0,2
+2023-09-14,Central,PA,Consumer,Second Class,Office Supplies,Binders,159.18,-14.05,0.15,3
+2024-01-08,South,WA,Corporate,First Class,Technology,Phones,3148.06,183.44,0.2,10
+2024-04-17,West,WA,Consumer,First Class,Office Supplies,Art,198.09,-6.5,0.0,6
+2023-09-26,East,GA,Home Office,Same Day,Office Supplies,Art,26.45,10.27,0.05,1
+2024-11-29,West,FL,Corporate,Second Class,Furniture,Bookcases,1458.33,18.08,0.15,6
+2024-10-29,South,WA,Home Office,Same Day,Office Supplies,Paper,400.94,125.62,0.0,8
+2024-12-06,South,FL,Corporate,Same Day,Technology,Machines,2569.19,171.79,0.0,7
+2024-02-17,South,NY,Home Office,Second Class,Office Supplies,Art,104.78,20.0,0.15,3
+2024-07-27,South,CA,Consumer,Same Day,Technology,Copiers,810.83,-62.29,0.15,3
+2023-01-17,Central,GA,Home Office,Second Class,Technology,Accessories,1587.67,104.51,0.0,3
+2024-09-07,South,PA,Corporate,Same Day,Office Supplies,Labels,451.3,55.94,0.1,10
+2023-12-19,West,NY,Consumer,Same Day,Technology,Copiers,306.56,31.99,0.1,3
+2023-09-13,Central,GA,Consumer,Standard Class,Technology,Accessories,3276.62,739.83,0.1,6
+2024-12-19,South,GA,Corporate,Second Class,Furniture,Furnishings,2177.52,141.87,0.0,10
+2023-09-16,West,FL,Consumer,Standard Class,Technology,Phones,231.75,28.72,0.0,2
+2023-12-04,Central,NY,Consumer,First Class,Technology,Accessories,3346.95,499.1,0.05,6
+2023-10-23,West,FL,Home Office,Standard Class,Furniture,Chairs,24.93,0.49,0.0,5
+2024-12-07,East,WA,Corporate,Standard Class,Office Supplies,Labels,330.16,95.32,0.15,10
+2023-11-28,East,WA,Consumer,Second Class,Furniture,Chairs,1198.42,110.29,0.0,9
+2024-08-28,West,IL,Consumer,First Class,Office Supplies,Labels,196.92,-9.1,0.15,3
+2024-09-14,South,PA,Corporate,First Class,Furniture,Chairs,895.31,4.31,0.15,7
+2023-08-05,South,,Home Office,Standard Class,Technology,Accessories,2111.66,29.57,0.1,8
+2024-10-24,Central,GA,Corporate,Same Day,Furniture,Bookcases,1456.58,-191.88,0.15,8
+2023-12-01,East,IL,Consumer,Second Class,Technology,Machines,1733.2,385.33,0.0,6
+2024-01-07,South,TX,Consumer,Same Day,Office Supplies,Binders,142.14,21.57,0.2,4
+2024-11-29,East,PA,Consumer,Same Day,Office Supplies,Storage,45.33,31.06,0.0,1
+2023-07-05,South,MA,Consumer,Same Day,Furniture,Tables,3075.83,665.03,0.0,10
+2023-12-09,West,FL,Corporate,Same Day,Office Supplies,Storage,343.03,24.56,0.0,7
+2023-07-28,East,NY,Consumer,Second Class,Furniture,Bookcases,565.34,160.61,0.1,3
+2023-07-23,Central,IL,Corporate,Standard Class,Technology,Phones,2240.01,189.89,0.1,7
+2023-05-30,West,MA,Home Office,First Class,Technology,Copiers,1093.68,204.72,0.1,2
+2023-12-01,West,IL,Consumer,Second Class,Office Supplies,Labels,201.49,15.1,0.1,5
+2024-03-03,West,GA,Corporate,Same Day,Office Supplies,Storage,146.31,-24.1,0.3,3
+2023-07-29,Central,MA,Corporate,First Class,Technology,Copiers,2318.22,159.04,0.1,6
+2024-12-07,East,NC,Corporate,Standard Class,Furniture,Bookcases,122.96,37.8,0.0,1
+2024-03-07,West,PA,Consumer,Second Class,Office Supplies,Paper,227.44,61.62,0.0,4
+2024-03-19,South,CA,Corporate,Standard Class,Office Supplies,Labels,88.26,16.68,0.05,2
+2024-12-04,South,NC,Corporate,Same Day,Technology,Copiers,624.0,-102.58,0.2,4
+2024-08-13,West,,Home Office,First Class,Office Supplies,Binders,30.46,-1.2,0.1,1
+2024-05-06,Central,MA,Home Office,Standard Class,Office Supplies,Art,81.01,31.84,0.0,2
+2024-08-25,Central,NY,Home Office,Second Class,Furniture,Bookcases,1019.55,-117.89,0.0,4
+2023-05-16,South,TX,Home Office,First Class,Technology,Accessories,4540.59,821.86,0.0,10
+2024-12-24,South,PA,Home Office,Standard Class,Technology,Copiers,1308.85,340.83,0.1,4
+2023-06-16,Central,NY,Consumer,First Class,Technology,Machines,5669.15,2025.89,0.0,10
+2024-07-19,Central,NY,Home Office,First Class,Office Supplies,Paper,201.19,37.9,0.1,8
+2023-04-13,West,IL,Consumer,Same Day,Office Supplies,Storage,376.21,86.77,0.0,9
+2023-10-16,South,PA,Home Office,Second Class,Technology,Phones,2205.62,-11.33,0.1,8
+2023-06-25,East,PA,Corporate,Same Day,Furniture,Tables,1481.79,46.56,0.1,9
+2024-05-14,Central,TX,Home Office,First Class,Furniture,Bookcases,2168.41,50.69,0.0,7
+2024-03-27,South,MA,Corporate,Same Day,Furniture,Chairs,216.74,49.67,0.0,2
+2024-08-22,South,PA,Home Office,Same Day,Furniture,Furnishings,1469.56,47.76,0.2,7
+2023-01-25,West,MA,Home Office,Same Day,Office Supplies,Art,258.41,,0.0,7
+2023-03-04,Central,NY,Consumer,First Class,Furniture,Chairs,168.15,-30.13,0.3,3
+2024-04-06,East,FL,Home Office,Second Class,Technology,Machines,1499.86,94.48,0.05,4
+2023-11-16,South,TX,Corporate,Same Day,Furniture,Furnishings,180.91,24.67,0.1,2
+2024-12-07,South,TX,Home Office,Same Day,Technology,Phones,2774.37,101.13,0.1,6
+2024-03-23,Central,CA,Corporate,Second Class,Office Supplies,Binders,34.65,-5.43,0.05,7
+2024-04-11,East,MA,Home Office,Standard Class,Technology,Machines,2635.59,75.44,0.0,9
+2023-11-13,Central,NY,Consumer,Standard Class,Furniture,Furnishings,557.6,37.78,0.15,3
+2024-10-01,South,NC,Home Office,Second Class,Furniture,Tables,265.46,32.4,0.1,3
+2023-01-11,East,FL,Consumer,Second Class,Office Supplies,Binders,285.5,55.01,0.05,6
+2023-12-30,West,NC,Corporate,Same Day,Technology,Phones,3022.42,368.08,0.15,6
+2024-04-30,South,MA,Home Office,Second Class,Furniture,Bookcases,1355.6,-62.01,0.1,10
+2024-12-24,East,GA,Home Office,First Class,Furniture,Furnishings,273.32,5.72,0.1,2
+2024-10-03,Central,NC,Consumer,Standard Class,Technology,Copiers,3687.65,340.58,0.0,6
+2023-03-05,Central,WA,Home Office,First Class,Technology,Accessories,1737.48,-44.97,0.1,8
+2024-10-01,South,MA,Corporate,Standard Class,Furniture,Tables,325.36,8.05,0.2,4
+2023-09-24,East,GA,Home Office,Standard Class,Technology,Machines,335.45,101.45,0.05,1
+2023-07-03,South,NC,Corporate,Standard Class,Furniture,Furnishings,26.11,24.11,0.05,1
+2023-11-05,Central,WA,Consumer,Same Day,Furniture,Furnishings,1479.99,191.89,0.15,9
+2024-04-14,West,FL,Consumer,Standard Class,Technology,Copiers,2652.27,338.43,0.05,8
+2023-10-28,West,TX,Corporate,Same Day,Furniture,Furnishings,1489.88,443.22,0.0,6
+2023-10-02,West,GA,Consumer,Same Day,Technology,Accessories,1716.49,-98.1,0.2,6
+2023-11-10,West,MA,Home Office,Second Class,Furniture,Bookcases,333.4,-35.54,0.0,1
+2023-11-12,South,CA,Corporate,First Class,Technology,Copiers,688.51,118.81,0.0,3
+2024-05-20,East,GA,Corporate,First Class,Furniture,Tables,1230.83,-46.39,0.2,6
+2023-07-14,East,CA,Consumer,Same Day,Office Supplies,Binders,93.55,16.24,0.15,2
+2023-10-10,South,TX,Home Office,Second Class,Office Supplies,Labels,29.27,5.64,0.0,1
+2024-06-05,Central,NC,Consumer,Standard Class,Furniture,Tables,1442.33,431.81,0.0,7
+2024-04-09,West,CA,Home Office,Second Class,Technology,Machines,963.5,203.31,0.0,4
+2024-04-24,South,WA,Corporate,Standard Class,Office Supplies,Labels,33.6,-0.97,0.05,1
+2023-03-09,West,FL,Consumer,Standard Class,Office Supplies,Storage,165.04,-1.31,0.0,9
+2023-12-15,South,IL,Home Office,Second Class,Furniture,Chairs,301.82,3.86,0.0,2
+2023-12-29,Central,NC,Corporate,Second Class,Technology,Machines,275.51,55.58,0.1,1
+2024-08-12,South,CA,Home Office,Same Day,Technology,Machines,1563.77,57.77,0.05,4
+2024-06-25,South,CA,Consumer,Second Class,Technology,Phones,1323.13,,0.15,4
+2023-12-19,South,PA,Consumer,Same Day,Technology,Accessories,524.4,52.68,0.0,9
+2023-11-12,Central,TX,Corporate,Second Class,Technology,Accessories,1233.21,-107.01,0.1,7
+2024-04-16,West,,Home Office,Same Day,Technology,Accessories,3549.06,1156.17,0.0,9
+2023-06-03,South,NY,Home Office,First Class,Office Supplies,Storage,490.1,12.09,0.15,9
+2024-04-27,Central,NC,Consumer,First Class,Technology,Machines,3195.2,1092.78,0.0,9
+2024-05-27,East,PA,Home Office,Second Class,Office Supplies,Storage,176.25,21.14,0.15,4
+2024-08-13,East,CA,Corporate,Same Day,Office Supplies,Storage,250.66,-26.96,0.1,10
+2023-03-24,Central,NC,Consumer,Second Class,Technology,Phones,421.79,-8.23,0.15,5
+2024-05-24,West,CA,Consumer,Second Class,Furniture,Tables,1860.05,279.07,0.0,6
+2024-05-23,East,MA,Corporate,Same Day,Technology,Copiers,2929.01,184.78,0.05,6
+2023-04-16,South,IL,Corporate,Same Day,Office Supplies,Paper,321.78,75.66,0.0,10
+2023-05-23,East,CA,Home Office,Standard Class,Technology,Phones,1649.5,386.63,0.0,8
+2024-05-27,West,NC,Corporate,Same Day,Technology,Phones,1330.65,323.71,0.0,9
+2024-02-18,West,MA,Corporate,Standard Class,Technology,Machines,760.08,36.33,0.0,3
+2023-11-25,East,PA,Corporate,First Class,Furniture,Chairs,532.93,-22.14,0.1,4
+2023-06-21,East,FL,Home Office,First Class,Furniture,Bookcases,508.53,84.01,0.05,3
+2023-11-11,Central,GA,Consumer,Second Class,Technology,Accessories,2684.17,741.95,0.0,8
+2023-07-02,Central,MA,Corporate,First Class,Furniture,Tables,471.97,-42.71,0.15,7
+2023-06-23,South,NC,Home Office,Standard Class,Technology,Machines,1416.2,356.26,0.0,3
+2024-02-18,West,IL,Corporate,Standard Class,Office Supplies,Binders,97.18,9.11,0.0,4
+2023-07-22,East,WA,Consumer,Same Day,Technology,Machines,2190.37,-3.56,0.15,10
+2023-12-04,West,WA,Home Office,First Class,Technology,Phones,5331.21,1085.93,0.05,8
+2024-05-14,East,WA,Consumer,Standard Class,Office Supplies,Art,115.65,-13.69,0.15,4
+2023-12-08,Central,FL,Consumer,Standard Class,Technology,Accessories,252.96,23.41,0.1,1
+2024-12-08,West,IL,Corporate,Same Day,Office Supplies,Art,34.51,-9.74,0.05,1
+2024-07-16,Central,WA,Home Office,Standard Class,Technology,Copiers,3073.14,5.54,0.0,10
+2024-08-02,West,PA,Home Office,Standard Class,Office Supplies,Paper,468.97,102.57,0.0,7
+2024-09-23,West,IL,Corporate,Second Class,Furniture,Furnishings,125.34,9.12,0.2,1
+2023-01-11,South,NY,Corporate,Standard Class,Technology,Copiers,1719.07,609.72,0.0,3
+2023-03-06,South,,Consumer,Second Class,Technology,Machines,575.27,19.75,0.0,3
+2023-08-29,East,NY,Consumer,Same Day,Technology,Copiers,3014.36,492.18,0.1,8
+2024-03-07,Central,GA,Consumer,Standard Class,Office Supplies,Storage,136.45,3.77,0.2,4
+2023-03-17,West,IL,Corporate,Second Class,Furniture,Bookcases,2312.82,-3.11,0.1,10
+2023-10-17,South,WA,Corporate,Second Class,Furniture,Tables,680.19,-82.32,0.2,7
+2023-05-19,Central,CA,Home Office,Same Day,Furniture,Chairs,1759.92,-0.9,0.0,9
+2023-05-24,Central,PA,Corporate,First Class,Furniture,Tables,2045.31,260.66,0.0,9
+2023-03-12,Central,FL,Corporate,Second Class,Furniture,Furnishings,1767.28,-38.48,0.0,8
+2024-10-03,Central,NY,Consumer,Same Day,Office Supplies,Storage,361.97,62.01,0.0,10
+2024-09-28,West,TX,Home Office,Standard Class,Office Supplies,Paper,252.94,,0.05,6
+2023-08-17,West,IL,Consumer,Same Day,Office Supplies,Storage,67.16,21.51,0.2,3
+2024-09-17,South,MA,Corporate,Second Class,Office Supplies,Storage,45.85,3.39,0.05,3
+2023-11-09,Central,IL,Home Office,First Class,Technology,Copiers,2932.55,16.35,0.15,6
+2024-06-11,South,GA,Corporate,First Class,Technology,Copiers,1529.6,379.44,0.0,4
+2023-02-11,Central,CA,Consumer,Second Class,Technology,Phones,845.59,61.73,0.1,3
+2024-04-18,East,MA,Home Office,First Class,Furniture,Tables,1128.22,113.14,0.0,7
+2024-03-04,Central,NC,Home Office,Second Class,Technology,Phones,1826.06,310.59,0.0,6
+2024-07-31,East,FL,Consumer,Standard Class,Technology,Accessories,4135.5,860.34,0.0,9
+2023-09-08,East,GA,Corporate,Same Day,Technology,Machines,2833.74,327.14,0.1,10
+2023-04-12,East,FL,Home Office,First Class,Furniture,Furnishings,674.81,131.0,0.0,7
+2024-10-02,Central,CA,Corporate,Same Day,Furniture,Furnishings,924.4,-133.63,0.2,6
+2024-08-17,East,TX,Home Office,First Class,Furniture,Bookcases,269.11,35.8,0.0,2
+2023-06-11,East,NC,Corporate,Second Class,Technology,Machines,1517.79,264.89,0.0,4
+2024-02-14,East,FL,Corporate,First Class,Furniture,Chairs,1516.62,144.62,0.2,10
+2024-03-09,South,MA,Consumer,Second Class,Office Supplies,Storage,58.39,-1.87,0.1,8
+2024-11-20,South,GA,Corporate,Same Day,Furniture,Chairs,385.11,-3.85,0.1,4
+2024-07-21,West,NY,Home Office,Same Day,Office Supplies,Binders,169.23,13.01,0.05,5
+2023-09-14,West,CA,Corporate,Standard Class,Furniture,Furnishings,1392.15,215.75,0.05,5
+2024-04-20,West,PA,Corporate,First Class,Office Supplies,Paper,196.1,65.34,0.0,3
+2023-07-15,South,CA,Consumer,Standard Class,Furniture,Furnishings,1217.7,30.49,0.0,6
+2023-10-14,South,,Consumer,First Class,Office Supplies,Labels,478.76,100.34,0.0,10
+2023-07-07,West,NC,Corporate,Same Day,Technology,Copiers,1900.83,475.71,0.15,9
+2023-11-25,South,MA,Corporate,Second Class,Furniture,Tables,179.07,-16.86,0.1,1
+2024-05-24,West,CA,Consumer,Second Class,Furniture,Tables,1860.05,279.07,0.0,6
+2024-04-25,Central,GA,Corporate,Standard Class,Furniture,Chairs,1566.67,313.07,0.0,8
+2023-08-18,South,IL,Corporate,Second Class,Technology,Machines,350.83,10.64,0.05,1
+2024-09-08,West,NY,Consumer,Standard Class,Technology,Machines,1413.57,130.79,0.05,5
+2024-09-21,West,MA,Home Office,Same Day,Office Supplies,Binders,264.39,36.23,0.15,9
+2024-04-01,West,,Corporate,Second Class,Office Supplies,Labels,236.29,33.6,0.15,7
+2024-05-10,East,FL,Consumer,Same Day,Technology,Machines,2453.65,55.41,0.0,7
+2024-05-23,South,GA,Home Office,Second Class,Office Supplies,Labels,650.68,287.74,0.0,10
+2023-01-16,East,FL,Home Office,First Class,Technology,Phones,523.57,19.44,0.05,2
+2024-03-17,South,NY,Home Office,First Class,Technology,Machines,2495.7,367.27,0.0,7
+2023-11-23,East,FL,Corporate,Second Class,Furniture,Furnishings,974.63,179.23,0.1,7
+2023-09-08,West,NC,Home Office,First Class,Office Supplies,Paper,114.13,38.3,0.2,9
